@@ -1,0 +1,12 @@
+0.01.829.130 W load: special_eos_id is not in special_eog_ids - the tokenizer config may be incorrect
+0.04.389.589 I cmn          init: llama threadpool init, n_threads = 6
+0.04.459.832 I 
+0.04.460.170 I system_info: n_threads = 6 (n_threads_batch = 6) / 18 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | LLAMAFILE = 1 | ACCELERATE = 1 | REPACK = 1 | 
+0.04.460.292 I perplexity: saving all logits to <home>/strata-bench/kit/../base-inkling.kld
+0.04.460.297 I perplexity: tokenizing the input ..
+0.04.471.528 I perplexity: tokenization took 11.229 ms
+0.04.471.535 I perplexity: calculating perplexity over 9 chunks, n_ctx=1024, batch_size=2048, n_seq=2
+0.06.811.977 I perplexity: 2.33 seconds per pass - ETA 0.17 minutes
+[1]1.3096,[2]1.3503,[3]2.2388,[4]2.6039,[5]2.9018,[6]2.8276,[7]2.7006,[8]2.4911,[9]2.2590,
+0.15.707.691 I Final estimate: PPL = 2.2590 +/- 0.06152
+

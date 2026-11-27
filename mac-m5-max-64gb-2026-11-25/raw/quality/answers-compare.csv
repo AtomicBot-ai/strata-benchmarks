@@ -1,0 +1,137 @@
+pair,prompt,identical,prefix_chars,len_a,len_b,a_at_diff,b_at_diff,note
+qwen: Strata default vs llama.cpp,1,1,37,37,37,,,
+qwen: Strata default vs llama.cpp,2,0,382,678,678,"lications requiring data integrity, such","lications requiring accuracy, such as we",
+qwen: Strata default vs llama.cpp,3,1,728,728,728,,,
+qwen: Strata default vs llama.cpp,4,1,350,350,350,,,
+qwen: Strata default vs llama.cpp,5,1,68,68,68,,,
+qwen: Strata default vs llama.cpp,6,1,200,200,200,,,
+qwen: Strata default vs llama.cpp,7,0,95,506,495,"roduct Rule**.
+
+### 1. Identify the comp","roduct Rule**.
+
+### Step 1: Identify the",
+qwen: Strata default vs llama.cpp,8,1,187,187,187,,,
+qwen: Strata default vs llama.cpp,9,1,391,391,391,,,
+qwen: Strata default vs llama.cpp,10,0,56,833,871,"mplex problem, like writing a research p","mplex problem, like designing a house. Y",
+qwen: Strata default vs llama.cpp,11,0,591,633,641,"transitive property:
+$$ \text{Bloop} \su",transitive property: if $A \subseteq B$ ,
+qwen: Strata default vs llama.cpp,12,1,29,29,29,,,
+qwen: Strata default vs llama.cpp,13,0,736,898,900,rth Pole is tilted *toward* the Sun. Thi,rth Pole is tilted **toward** the Sun. T,
+qwen: Strata default vs llama.cpp,14,1,448,448,448,,,
+qwen: Strata default vs llama.cpp,15,1,251,251,251,,,
+qwen: Strata default vs llama.cpp,16,1,758,758,758,,,
+qwen: Strata default vs llama.cpp,17,1,237,237,237,,,
+qwen: Strata default vs llama.cpp,18,0,52,74,74,"t on the wet ground
+Gray sky turns to gr","t on the wet ground
+Autumn whispers soft",
+qwen: Strata default vs llama.cpp,19,0,64,842,834,ition** is a bug in concurrent programmi,ition** is a bug in a computer program t,
+qwen: Strata default vs llama.cpp,20,1,539,539,539,,,
+qwen: Strata default vs llama.cpp,ALL,13/20,,,,strata-mac-2026-11-25/quality/qwen-strata-q2-answers.jsonl,strata-mac-2026-11-25/quality/qwen-llama-q2-answers.jsonl,
+qwen: Strata off vs llama.cpp,1,1,37,37,37,,,
+qwen: Strata off vs llama.cpp,2,0,382,678,678,"lications requiring data integrity, such","lications requiring accuracy, such as we",
+qwen: Strata off vs llama.cpp,3,1,728,728,728,,,
+qwen: Strata off vs llama.cpp,4,1,350,350,350,,,
+qwen: Strata off vs llama.cpp,5,1,68,68,68,,,
+qwen: Strata off vs llama.cpp,6,1,200,200,200,,,
+qwen: Strata off vs llama.cpp,7,0,95,506,495,"roduct Rule**.
+
+### 1. Identify the comp","roduct Rule**.
+
+### Step 1: Identify the",
+qwen: Strata off vs llama.cpp,8,1,187,187,187,,,
+qwen: Strata off vs llama.cpp,9,1,391,391,391,,,
+qwen: Strata off vs llama.cpp,10,0,56,833,871,"mplex problem, like writing a research p","mplex problem, like designing a house. Y",
+qwen: Strata off vs llama.cpp,11,0,591,633,641,"transitive property:
+$$ \text{Bloop} \su",transitive property: if $A \subseteq B$ ,
+qwen: Strata off vs llama.cpp,12,1,29,29,29,,,
+qwen: Strata off vs llama.cpp,13,0,736,898,900,rth Pole is tilted *toward* the Sun. Thi,rth Pole is tilted **toward** the Sun. T,
+qwen: Strata off vs llama.cpp,14,1,448,448,448,,,
+qwen: Strata off vs llama.cpp,15,1,251,251,251,,,
+qwen: Strata off vs llama.cpp,16,1,758,758,758,,,
+qwen: Strata off vs llama.cpp,17,1,237,237,237,,,
+qwen: Strata off vs llama.cpp,18,0,52,74,74,"t on the wet ground
+Gray sky turns to gr","t on the wet ground
+Autumn whispers soft",
+qwen: Strata off vs llama.cpp,19,0,64,842,834,ition** is a bug in concurrent programmi,ition** is a bug in a computer program t,
+qwen: Strata off vs llama.cpp,20,1,539,539,539,,,
+qwen: Strata off vs llama.cpp,ALL,13/20,,,,strata-mac-2026-11-25/quality/qwen-strata-q2-off-answers.jsonl,strata-mac-2026-11-25/quality/qwen-llama-q2-answers.jsonl,
+ink: Strata default vs llama.cpp,1,1,37,37,37,,,
+ink: Strata default vs llama.cpp,2,0,43,667,521,"ented protocol that guarantees reliable,","ented protocol that ensures reliable, or",
+ink: Strata default vs llama.cpp,3,0,60,633,636,"o sorted lists into one sorted list:
+
+``",o sorted lists into a single sorted list,
+ink: Strata default vs llama.cpp,4,1,115,115,115,,,
+ink: Strata default vs llama.cpp,5,0,26,68,69,nion a été déplacée à jeudi parce que la,nion a été déplacée au jeudi parce que l,
+ink: Strata default vs llama.cpp,6,1,140,140,140,,,
+ink: Strata default vs llama.cpp,7,0,19,286,176,The derivative of x^3 * sin(x) is found,The derivative of x³ * sin(x) is found ,
+ink: Strata default vs llama.cpp,8,0,44,384,164,"(o.amount) AS total_order_amount
+FROM cu","(o.amount) AS total_amount
+FROM customer",
+ink: Strata default vs llama.cpp,9,0,21,369,340,omeo and Juliet are two young lovers fro,omeo and Juliet are star-crossed lovers ,
+ink: Strata default vs llama.cpp,10,0,127,956,932,ex tasks by using a specialized team of ,"ex tasks by using a ""team"" of specialize",
+ink: Strata default vs llama.cpp,11,0,161,212,249,p is a lazzie. This follows from transit,p is a lazzie. This is a straightforward,
+ink: Strata default vs llama.cpp,12,0,190,391,380,"r each `.txt` file, plus a total at the ","r each `.txt` file, followed by a total ",
+ink: Strata default vs llama.cpp,13,0,77,594,604,"As Earth orbits the sun, this tilt chang","As Earth orbits the Sun, this tilt chang",
+ink: Strata default vs llama.cpp,14,0,57,183,182,"Celsius is:
+
+C = (F − 32) × 5/9
+
+Substit","Celsius is:
+
+C = (F - 32) × 5/9
+
+Substit",
+ink: Strata default vs llama.cpp,15,0,4,694,698,Here is a simple debounc,Here's a simple debounce,
+ink: Strata default vs llama.cpp,16,1,343,343,343,,,
+ink: Strata default vs llama.cpp,17,0,0,20,156,"3, 7, 19, 42, 56, 88","7, 3, 19, 42, 56, 88",
+ink: Strata default vs llama.cpp,18,0,26,77,82," rain falls softly,
+Leaves tumble in the"," rain falls softly,
+leaves swirl in the ",
+ink: Strata default vs llama.cpp,19,0,30,576,578,dition occurs when the outcome of a prog,dition occurs when two or more processes,
+ink: Strata default vs llama.cpp,20,0,7,79,61,"17 × 23
+
+Break it down:
+17 ","17 × 23 = 391
+
+Work:
+17 × 2",
+ink: Strata default vs llama.cpp,ALL,4/20,,,,strata-mac-2026-11-25/quality/ink-strata-iq3xxs-answers.jsonl,strata-mac-2026-11-25/quality/ink-llama-iq3xxs-answers.jsonl,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,1,1,37,37,37,,,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,2,0,43,521,588,"ented protocol that ensures reliable, or","ented protocol that guarantees reliable,",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,3,0,4,636,572,Here is a Python functio,Here's a Python function,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,4,0,43,115,164,"istance ÷ total time
+
+= 180 km ÷ 2.5 hou","istance ÷ total time.
+
+Distance = 180 km",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,5,0,26,69,68,nion a été déplacée au jeudi parce que l,nion a été déplacée à jeudi parce que la,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,6,1,140,140,140,,,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,7,0,19,176,282,The derivative of x³ * sin(x) is found ,The derivative of x^3 * sin(x) is found,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,8,1,164,164,164,,,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,9,0,157,340,383, romance leads to a series of tragic eve, romance leads to a tragic chain of even,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,10,0,83,932,923,igence architecture designed to handle c,igence architecture that uses multiple s,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,11,0,8,249,246,Yes. If all bloops are razzi,Yes. If every bloop is a raz,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,12,0,190,380,518,"r each `.txt` file, followed by a total ","r each `.txt` file, plus a total at the ",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,13,0,47,604,930,used by the tilt of its axis. As Earth o,used by the tilt of the planet's axis as,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,14,0,145,182,183,"9
+C = 200/9
+C ≈ 22.2°C
+
+So, 72°F is appr","9
+C = 200/9
+C ≈ 22.22°C
+
+So, 72°F is app",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,15,0,83,698,699,"
+function debounce(fn, delay) {
+  let ti","
+function debounce(func, delay) {
+  let ",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,16,0,94,343,394,"o identical diploid cells, while meiosis","o identical diploid daughter cells, whil",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,17,0,0,156,20,"7, 3, 19, 42, 56, 88","3, 7, 19, 42, 56, 88",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,18,0,26,82,73," rain falls softly,
+leaves swirl in the "," rain falls softly,
+Leaves swirl in pudd",
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,19,0,178,578,521, they execute. This happens because the , they execute. This can lead to inconsis,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,20,1,61,61,61,,,
+ink: llama.cpp IQ3_XXS vs Q8_K_XL,ALL,4/20,,,,strata-mac-2026-11-25/quality/ink-llama-iq3xxs-answers.jsonl,strata-mac-2026-11-25/quality/ink-llama-q8kxl-answers.jsonl,

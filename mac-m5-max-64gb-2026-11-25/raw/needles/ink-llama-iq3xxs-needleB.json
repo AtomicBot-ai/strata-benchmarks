@@ -1,0 +1,179 @@
+[
+ {
+  "length": "8k",
+  "depth": 10,
+  "prompt_tokens": 8758,
+  "seconds": 12.7,
+  "found": true,
+  "key": "velvet",
+  "value": "8812311",
+  "distractors": [
+   {
+    "key": "tundra",
+    "value": "8580488",
+    "depth": 28
+   },
+   {
+    "key": "orchid",
+    "value": "9520162",
+    "depth": 70
+   },
+   {
+    "key": "juniper",
+    "value": "4186027",
+    "depth": 65
+   }
+  ],
+  "answer": "8812311"
+ },
+ {
+  "length": "8k",
+  "depth": 50,
+  "prompt_tokens": 8757,
+  "seconds": 12.8,
+  "found": true,
+  "key": "harbor",
+  "value": "3378927",
+  "distractors": [
+   {
+    "key": "falcon",
+    "value": "2521199",
+    "depth": 62
+   },
+   {
+    "key": "glacier",
+    "value": "1702635",
+    "depth": 88
+   },
+   {
+    "key": "copper",
+    "value": "7646461",
+    "depth": 83
+   }
+  ],
+  "answer": "3378927"
+ },
+ {
+  "length": "8k",
+  "depth": 90,
+  "prompt_tokens": 8758,
+  "seconds": 12.7,
+  "found": true,
+  "key": "harbor",
+  "value": "2059731",
+  "distractors": [
+   {
+    "key": "lantern",
+    "value": "1999101",
+    "depth": 35
+   },
+   {
+    "key": "amber",
+    "value": "1598154",
+    "depth": 81
+   },
+   {
+    "key": "orchid",
+    "value": "4191165",
+    "depth": 8
+   }
+  ],
+  "answer": "2059731"
+ },
+ {
+  "length": "16k",
+  "depth": 10,
+  "prompt_tokens": 17258,
+  "seconds": 28.5,
+  "found": true,
+  "key": "velvet",
+  "value": "4276948",
+  "distractors": [
+   {
+    "key": "harbor",
+    "value": "9709457",
+    "depth": 68
+   },
+   {
+    "key": "glacier",
+    "value": "4919923",
+    "depth": 5
+   },
+   {
+    "key": "lantern",
+    "value": "5935044",
+    "depth": 89
+   }
+  ],
+  "answer": "4276948"
+ },
+ {
+  "length": "16k",
+  "depth": 50,
+  "prompt_tokens": 17257,
+  "seconds": 28.5,
+  "found": true,
+  "key": "quartz",
+  "value": "7824614",
+  "distractors": [
+   {
+    "key": "glacier",
+    "value": "2395922",
+    "depth": 34
+   },
+   {
+    "key": "meadow",
+    "value": "5261324",
+    "depth": 70
+   },
+   {
+    "key": "copper",
+    "value": "6289473",
+    "depth": 41
+   }
+  ],
+  "answer": "7824614"
+ },
+ {
+  "length": "16k",
+  "depth": 90,
+  "prompt_tokens": 17258,
+  "seconds": 28.5,
+  "found": true,
+  "key": "amber",
+  "value": "2810713",
+  "distractors": [
+   {
+    "key": "falcon",
+    "value": "7717594",
+    "depth": 54
+   },
+   {
+    "key": "lantern",
+    "value": "2808635",
+    "depth": 13
+   },
+   {
+    "key": "juniper",
+    "value": "5880540",
+    "depth": 7
+   }
+  ],
+  "answer": "2810713"
+ },
+ {
+  "length": "32k",
+  "depth": 10,
+  "error": "HTTP Error 400: Bad Request"
+ },
+ {
+  "length": "32k",
+  "depth": 50,
+  "error": "HTTP Error 400: Bad Request"
+ },
+ {
+  "length": "32k",
+  "depth": 90,
+  "error": "HTTP Error 400: Bad Request"
+ }
+]

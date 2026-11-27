@@ -1,0 +1,103 @@
+job,test,server,engine,variant,model,file,length,depth,prompt_tokens,found,want,answer,seconds,error,context
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,8k,10,7183,True,meadow-copper-504,meadow-copper-504,4.9,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,8k,50,7183,True,falcon-quartz-940,falcon-quartz-940,4.4,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,8k,90,7184,True,willow-cobalt-696,willow-cobalt-696,4.4,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,16k,10,14061,True,falcon-saffron-138,falcon-saffron-138,9.0,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,16k,50,14059,True,quartz-tundra-528,quartz-tundra-528,8.9,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,16k,90,14059,True,quartz-glacier-192,quartz-glacier-192,9.3,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,32k,10,27761,True,tundra-falcon-946,tundra-falcon-946,19.0,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,32k,50,27761,True,willow-glacier-745,willow-glacier-745,17.8,,32768
+qwen-strata-q2-needleA,A,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,32k,90,27762,True,falcon-juniper-150,falcon-juniper-150,18.0,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,8k,10,7245,True,8812311,8812311,5.2,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,8k,50,7243,True,3378927,3378927,4.8,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,8k,90,7243,True,2059731,2059731,4.9,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,16k,10,14119,True,4276948,4276948,9.3,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,16k,50,14120,True,7824614,7824614,9.0,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,16k,90,14121,True,2810713,2810713,9.1,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,32k,10,27821,True,8885078,8885078,18.4,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,32k,50,27823,True,6579860,6579860,17.8,,32768
+qwen-strata-q2-needleB,B,strata-qwen-q2,Strata,default,Qwen3.8-Flash-Next,Q2_0,32k,90,27822,True,9167539,9167539,17.8,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,8k,10,7178,True,meadow-copper-504,meadow-copper-504,7.5,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,8k,50,7178,True,falcon-quartz-940,falcon-quartz-940,7.3,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,8k,90,7179,True,willow-cobalt-696,willow-cobalt-696,7.4,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,16k,10,13975,True,falcon-saffron-138,falcon-saffron-138,14.9,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,16k,50,13973,True,quartz-tundra-528,quartz-tundra-528,15.2,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,16k,90,13973,True,quartz-glacier-192,quartz-glacier-192,15.4,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,32k,10,27648,True,tundra-falcon-946,tundra-falcon-946,30.9,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,32k,50,27648,True,willow-glacier-745,willow-glacier-745,30.0,,32768
+qwen-llama-q2-needleA,A,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,32k,90,27649,True,falcon-juniper-150,falcon-juniper-150,29.4,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,8k,10,7240,True,8812311,8812311,7.4,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,8k,50,7238,True,3378927,3378927,7.4,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,8k,90,7238,True,2059731,2059731,7.5,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,16k,10,14033,True,4276948,4276948,14.7,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,16k,50,14034,True,7824614,7824614,14.8,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,16k,90,14035,True,2810713,2810713,15.0,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,32k,10,27708,True,8885078,8885078,29.7,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,32k,50,27710,True,6579860,6579860,29.3,,32768
+qwen-llama-q2-needleB,B,llama-qwen-q2,llama.cpp,,Qwen3.8-Flash-Next,Q2_0,32k,90,27709,True,9167539,9167539,29.3,,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,8k,10,8724,True,meadow-copper-504,meadow-copper-504,5.0,,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,8k,50,8724,True,falcon-quartz-940,falcon-quartz-940,5.0,,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,8k,90,8724,True,willow-cobalt-696,willow-cobalt-696,5.1,,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,16k,10,17267,True,falcon-saffron-138,falcon-saffron-138,10.3,,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,16k,50,17267,True,quartz-tundra-528,quartz-tundra-528,10.4,,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,16k,90,17268,True,quartz-glacier-192,quartz-glacier-192,10.5,,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,10,,,,,,HTTP Error 400: Bad Request,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,50,,,,,,HTTP Error 400: Bad Request,32768
+ink-strata-iq3xxs-needleA,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,90,,,,,,HTTP Error 400: Bad Request,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,8k,10,8774,True,8812311,8812311,5.1,,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,8k,50,8773,True,3378927,3378927,5.0,,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,8k,90,8774,True,2059731,2059731,5.1,,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,16k,10,17317,True,4276948,4276948,10.3,,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,16k,50,17316,True,7824614,7824614,10.6,,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,16k,90,17317,True,2810713,2810713,10.7,,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,10,,,,,,HTTP Error 400: Bad Request,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,50,,,,,,HTTP Error 400: Bad Request,32768
+ink-strata-iq3xxs-needleB,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,90,,,,,,HTTP Error 400: Bad Request,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,8k,10,8708,True,meadow-copper-504,meadow-copper-504,12.6,,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,8k,50,8708,True,falcon-quartz-940,falcon-quartz-940,12.6,,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,8k,90,8708,True,willow-cobalt-696,willow-cobalt-696,12.6,,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,16k,10,17208,True,falcon-saffron-138,falcon-saffron-138,28.5,,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,16k,50,17208,True,quartz-tundra-528,quartz-tundra-528,28.4,,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,16k,90,17209,True,quartz-glacier-192,quartz-glacier-192,28.5,,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,10,,,,,,HTTP Error 400: Bad Request,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,50,,,,,,HTTP Error 400: Bad Request,32768
+ink-llama-iq3xxs-needleA,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,90,,,,,,HTTP Error 400: Bad Request,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,8k,10,8758,True,8812311,8812311,12.7,,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,8k,50,8757,True,3378927,3378927,12.8,,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,8k,90,8758,True,2059731,2059731,12.7,,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,16k,10,17258,True,4276948,4276948,28.5,,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,16k,50,17257,True,7824614,7824614,28.5,,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,16k,90,17258,True,2810713,2810713,28.5,,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,10,,,,,,HTTP Error 400: Bad Request,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,50,,,,,,HTTP Error 400: Bad Request,32768
+ink-llama-iq3xxs-needleB,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,90,,,,,,HTTP Error 400: Bad Request,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",8k,10,8708,True,meadow-copper-504,meadow-copper-504<|end_message|>,4.6,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",8k,50,8708,True,falcon-quartz-940,falcon-quartz-940<|end_message|>,4.4,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",8k,90,8708,True,willow-cobalt-696,willow-cobalt-696<|end_message|>,4.4,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",16k,10,17208,True,falcon-saffron-138,falcon-saffron-138<|end_message|>,9.1,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",16k,50,17208,True,quartz-tundra-528,quartz-tundra-528<|end_message|>,9.1,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",16k,90,17209,True,quartz-glacier-192,quartz-glacier-192<|end_message|>,9.2,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",32k,10,34469,True,tundra-falcon-946,tundra-falcon-946<|end_message|>,21.0,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",32k,50,34470,True,willow-glacier-745,willow-glacier-745<|end_message|>,20.8,,32768
+ink-mlx-4bit-needleA,A,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",32k,90,34469,True,falcon-juniper-150,falcon-juniper-150<|end_message|>,21.0,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",8k,10,8758,True,8812311,8812311<|end_message|>,4.5,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",8k,50,8757,True,3378927,3378927<|end_message|>,4.4,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",8k,90,8758,True,2059731,2059731<|end_message|>,4.4,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",16k,10,17258,True,4276948,4276948<|end_message|>,9.1,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",16k,50,17257,True,7824614,7824614<|end_message|>,9.1,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",16k,90,17258,True,2810713,2810713<|end_message|>,9.4,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",32k,10,34518,True,8885078,8885078<|end_message|>,20.9,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",32k,50,34518,True,6579860,6579860<|end_message|>,20.8,,32768
+ink-mlx-4bit-needleB,B,mlx-ink-4bit,mlx-lm,,Inkling-2-Mini,"MLX 4-bit (mlx-community), mlx-lm PR #2086",32k,90,34519,True,9167539,9167539<|end_message|>,21.1,,32768
+ink-strata-iq3xxs-needleA-32k-ctx40960,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,10,34528,True,meadow-copper-504,meadow-copper-504,22.4,,40960
+ink-strata-iq3xxs-needleA-32k-ctx40960,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,50,34528,True,falcon-quartz-940,falcon-quartz-940,23.3,,40960
+ink-strata-iq3xxs-needleA-32k-ctx40960,A,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,90,34528,True,willow-cobalt-696,willow-cobalt-696,23.5,,40960
+ink-strata-iq3xxs-needleB-32k-ctx40960,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,10,34578,True,8812311,8812311,22.4,,40960
+ink-strata-iq3xxs-needleB-32k-ctx40960,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,50,34577,True,3378927,3378927,22.6,,40960
+ink-strata-iq3xxs-needleB-32k-ctx40960,B,strata-ink-iq3xxs,Strata,default,Inkling-2-Mini,UD-IQ3_XXS,32k,90,34578,True,2059731,2059731,22.8,,40960
+ink-llama-iq3xxs-needleA-32k-ctx40960,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,10,34469,True,meadow-copper-504,meadow-copper-504,73.2,,40960
+ink-llama-iq3xxs-needleA-32k-ctx40960,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,50,34469,True,falcon-quartz-940,falcon-quartz-940,72.7,,40960
+ink-llama-iq3xxs-needleA-32k-ctx40960,A,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,90,34469,True,willow-cobalt-696,willow-cobalt-696,72.5,,40960
+ink-llama-iq3xxs-needleB-32k-ctx40960,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,10,34519,True,8812311,8812311,72.6,,40960
+ink-llama-iq3xxs-needleB-32k-ctx40960,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,50,34518,True,3378927,3378927,72.6,,40960
+ink-llama-iq3xxs-needleB-32k-ctx40960,B,llama-ink-iq3xxs,llama.cpp,,Inkling-2-Mini,UD-IQ3_XXS,32k,90,34519,True,2059731,2059731,72.6,,40960

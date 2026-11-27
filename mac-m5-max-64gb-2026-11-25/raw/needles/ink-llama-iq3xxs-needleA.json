@@ -1,0 +1,71 @@
+[
+ {
+  "length": "8k",
+  "depth": 10,
+  "prompt_tokens": 8708,
+  "seconds": 12.6,
+  "found": true,
+  "word": "meadow-copper-504",
+  "answer": "meadow-copper-504"
+ },
+ {
+  "length": "8k",
+  "depth": 50,
+  "prompt_tokens": 8708,
+  "seconds": 12.6,
+  "found": true,
+  "word": "falcon-quartz-940",
+  "answer": "falcon-quartz-940"
+ },
+ {
+  "length": "8k",
+  "depth": 90,
+  "prompt_tokens": 8708,
+  "seconds": 12.6,
+  "found": true,
+  "word": "willow-cobalt-696",
+  "answer": "willow-cobalt-696"
+ },
+ {
+  "length": "16k",
+  "depth": 10,
+  "prompt_tokens": 17208,
+  "seconds": 28.5,
+  "found": true,
+  "word": "falcon-saffron-138",
+  "answer": "falcon-saffron-138"
+ },
+ {
+  "length": "16k",
+  "depth": 50,
+  "prompt_tokens": 17208,
+  "seconds": 28.4,
+  "found": true,
+  "word": "quartz-tundra-528",
+  "answer": "quartz-tundra-528"
+ },
+ {
+  "length": "16k",
+  "depth": 90,
+  "prompt_tokens": 17209,
+  "seconds": 28.5,
+  "found": true,
+  "word": "quartz-glacier-192",
+  "answer": "quartz-glacier-192"
+ },
+ {
+  "length": "32k",
+  "depth": 10,
+  "error": "HTTP Error 400: Bad Request"
+ },
+ {
+  "length": "32k",
+  "depth": 50,
+  "error": "HTTP Error 400: Bad Request"
+ },
+ {
+  "length": "32k",
+  "depth": 90,
+  "error": "HTTP Error 400: Bad Request"
+ }
+]
