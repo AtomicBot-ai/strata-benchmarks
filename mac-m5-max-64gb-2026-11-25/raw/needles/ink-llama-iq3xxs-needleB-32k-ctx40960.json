@@ -1,0 +1,83 @@
+[
+ {
+  "length": "32k",
+  "depth": 10,
+  "prompt_tokens": 34519,
+  "seconds": 72.6,
+  "found": true,
+  "key": "velvet",
+  "value": "8812311",
+  "distractors": [
+   {
+    "key": "tundra",
+    "value": "8580488",
+    "depth": 28
+   },
+   {
+    "key": "orchid",
+    "value": "9520162",
+    "depth": 70
+   },
+   {
+    "key": "juniper",
+    "value": "4186027",
+    "depth": 65
+   }
+  ],
+  "answer": "8812311"
+ },
+ {
+  "length": "32k",
+  "depth": 50,
+  "prompt_tokens": 34518,
+  "seconds": 72.6,
+  "found": true,
+  "key": "harbor",
+  "value": "3378927",
+  "distractors": [
+   {
+    "key": "falcon",
+    "value": "2521199",
+    "depth": 62
+   },
+   {
+    "key": "glacier",
+    "value": "1702635",
+    "depth": 88
+   },
+   {
+    "key": "copper",
+    "value": "7646461",
+    "depth": 83
+   }
+  ],
+  "answer": "3378927"
+ },
+ {
+  "length": "32k",
+  "depth": 90,
+  "prompt_tokens": 34519,
+  "seconds": 72.6,
+  "found": true,
+  "key": "harbor",
+  "value": "2059731",
+  "distractors": [
+   {
+    "key": "lantern",
+    "value": "1999101",
+    "depth": 35
+   },
+   {
+    "key": "amber",
+    "value": "1598154",
+    "depth": 81
+   },
+   {
+    "key": "orchid",
+    "value": "4191165",
+    "depth": 8
+   }
+  ],
+  "answer": "2059731"
+ }
+]

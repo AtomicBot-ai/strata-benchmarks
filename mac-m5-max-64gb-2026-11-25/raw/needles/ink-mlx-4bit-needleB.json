@@ -1,0 +1,245 @@
+[
+ {
+  "length": "8k",
+  "depth": 10,
+  "prompt_tokens": 8758,
+  "seconds": 4.5,
+  "found": true,
+  "key": "velvet",
+  "value": "8812311",
+  "distractors": [
+   {
+    "key": "tundra",
+    "value": "8580488",
+    "depth": 28
+   },
+   {
+    "key": "orchid",
+    "value": "9520162",
+    "depth": 70
+   },
+   {
+    "key": "juniper",
+    "value": "4186027",
+    "depth": 65
+   }
+  ],
+  "answer": "8812311<|end_message|>"
+ },
+ {
+  "length": "8k",
+  "depth": 50,
+  "prompt_tokens": 8757,
+  "seconds": 4.4,
+  "found": true,
+  "key": "harbor",
+  "value": "3378927",
+  "distractors": [
+   {
+    "key": "falcon",
+    "value": "2521199",
+    "depth": 62
+   },
+   {
+    "key": "glacier",
+    "value": "1702635",
+    "depth": 88
+   },
+   {
+    "key": "copper",
+    "value": "7646461",
+    "depth": 83
+   }
+  ],
+  "answer": "3378927<|end_message|>"
+ },
+ {
+  "length": "8k",
+  "depth": 90,
+  "prompt_tokens": 8758,
+  "seconds": 4.4,
+  "found": true,
+  "key": "harbor",
+  "value": "2059731",
+  "distractors": [
+   {
+    "key": "lantern",
+    "value": "1999101",
+    "depth": 35
+   },
+   {
+    "key": "amber",
+    "value": "1598154",
+    "depth": 81
+   },
+   {
+    "key": "orchid",
+    "value": "4191165",
+    "depth": 8
+   }
+  ],
+  "answer": "2059731<|end_message|>"
+ },
+ {
+  "length": "16k",
+  "depth": 10,
+  "prompt_tokens": 17258,
+  "seconds": 9.1,
+  "found": true,
+  "key": "velvet",
+  "value": "4276948",
+  "distractors": [
+   {
+    "key": "harbor",
+    "value": "9709457",
+    "depth": 68
+   },
+   {
+    "key": "glacier",
+    "value": "4919923",
+    "depth": 5
+   },
+   {
+    "key": "lantern",
+    "value": "5935044",
+    "depth": 89
+   }
+  ],
+  "answer": "4276948<|end_message|>"
+ },
+ {
+  "length": "16k",
+  "depth": 50,
+  "prompt_tokens": 17257,
+  "seconds": 9.1,
+  "found": true,
+  "key": "quartz",
+  "value": "7824614",
+  "distractors": [
+   {
+    "key": "glacier",
+    "value": "2395922",
+    "depth": 34
+   },
+   {
+    "key": "meadow",
+    "value": "5261324",
+    "depth": 70
+   },
+   {
+    "key": "copper",
+    "value": "6289473",
+    "depth": 41
+   }
+  ],
+  "answer": "7824614<|end_message|>"
+ },
+ {
+  "length": "16k",
+  "depth": 90,
+  "prompt_tokens": 17258,
+  "seconds": 9.4,
+  "found": true,
+  "key": "amber",
+  "value": "2810713",
+  "distractors": [
+   {
+    "key": "falcon",
+    "value": "7717594",
+    "depth": 54
+   },
+   {
+    "key": "lantern",
+    "value": "2808635",
+    "depth": 13
+   },
+   {
+    "key": "juniper",
+    "value": "5880540",
+    "depth": 7
+   }
+  ],
+  "answer": "2810713<|end_message|>"
+ },
+ {
+  "length": "32k",
+  "depth": 10,
+  "prompt_tokens": 34518,
+  "seconds": 20.9,
+  "found": true,
+  "key": "amber",
+  "value": "8885078",
+  "distractors": [
+   {
+    "key": "willow",
+    "value": "7299227",
+    "depth": 77
+   },
+   {
+    "key": "velvet",
+    "value": "7667674",
+    "depth": 85
+   },
+   {
+    "key": "ember",
+    "value": "8042931",
+    "depth": 30
+   }
+  ],
+  "answer": "8885078<|end_message|>"
+ },
+ {
+  "length": "32k",
+  "depth": 50,
+  "prompt_tokens": 34518,
+  "seconds": 20.8,
+  "found": true,
+  "key": "orchid",
+  "value": "6579860",
+  "distractors": [
+   {
+    "key": "harbor",
+    "value": "1254166",
+    "depth": 22
+   },
+   {
+    "key": "falcon",
+    "value": "7879512",
+    "depth": 36
+   },
+   {
+    "key": "copper",
+    "value": "2979571",
+    "depth": 95
+   }
+  ],
+  "answer": "6579860<|end_message|>"
+ },
+ {
+  "length": "32k",
+  "depth": 90,
+  "prompt_tokens": 34519,
+  "seconds": 21.1,
+  "found": true,
+  "key": "willow",
+  "value": "9167539",
+  "distractors": [
+   {
+    "key": "amber",
+    "value": "3980944",
+    "depth": 70
+   },
+   {
+    "key": "velvet",
+    "value": "4160583",
+    "depth": 29
+   },
+   {
+    "key": "glacier",
+    "value": "8506543",
+    "depth": 21
+   }
+  ],
+  "answer": "9167539<|end_message|>"
+ }
+]
