@@ -1,0 +1,1298 @@
+{"kind": "memory", "t": 1796479478.1941206, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479478.1941206, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.75, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479478.4442391, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479478.4442391, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.75, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479478.6943262, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479478.6943262, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.75, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479478.9444113, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479478.9444113, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.75, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479479.1948063, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479479.1948063, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.17, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479479.4451914, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479479.4451914, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.17, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479479.6955738, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479479.6955738, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.17, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479479.9459577, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479479.9459577, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.17, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479480.1963534, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479480.1963534, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.13, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479480.4467347, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479480.4467347, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.13, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479480.6970599, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479480.6970599, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.13, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479480.9471545, "vram_bytes": 6715080704, "rss_bytes": 6274232320, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479480.9471545, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.13, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "request_start", "t": 1796479481.1946583, "rep": "cold"}
+{"kind": "memory", "t": 1796479481.1972268, "vram_bytes": 6715080704, "rss_bytes": 6279016448, "process_bytes": 6715080704}
+{"kind": "sys", "t": 1796479481.1972268, "gpu_in_use_bytes": 24260902912, "gpu_util_pct": 0.0, "power_w": 66.04, "sm_mhz": 2535.0, "temp_c": 38.85, "pressure_level": null}
+{"kind": "memory", "t": 1796479481.4473124, "vram_bytes": 6736052224, "rss_bytes": 6630879232, "process_bytes": 6736052224}
+{"kind": "sys", "t": 1796479481.4473124, "gpu_in_use_bytes": 24281874432, "gpu_util_pct": 3.0, "power_w": 66.31, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479481.6973991, "vram_bytes": 6736052224, "rss_bytes": 6877007872, "process_bytes": 6736052224}
+{"kind": "sys", "t": 1796479481.6973991, "gpu_in_use_bytes": 24281874432, "gpu_util_pct": 1.0, "power_w": 66.33, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479481.9475005, "vram_bytes": 6736052224, "rss_bytes": 7163252736, "process_bytes": 6736052224}
+{"kind": "sys", "t": 1796479481.9475005, "gpu_in_use_bytes": 24281874432, "gpu_util_pct": 1.0, "power_w": 66.32, "sm_mhz": 2535.0, "temp_c": 38.88, "pressure_level": null}
+{"kind": "memory", "t": 1796479482.19753, "vram_bytes": 6736052224, "rss_bytes": 7405142016, "process_bytes": 6736052224}
+{"kind": "sys", "t": 1796479482.19753, "gpu_in_use_bytes": 24281874432, "gpu_util_pct": 1.0, "power_w": 66.33, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479482.4476278, "vram_bytes": 6736052224, "rss_bytes": 7720472576, "process_bytes": 6736052224}
+{"kind": "sys", "t": 1796479482.4476278, "gpu_in_use_bytes": 24281874432, "gpu_util_pct": 1.0, "power_w": 66.66, "sm_mhz": 2535.0, "temp_c": 38.88, "pressure_level": null}
+{"kind": "memory", "t": 1796479482.6977196, "vram_bytes": 6742343680, "rss_bytes": 8092229632, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479482.6977196, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 6.0, "power_w": 66.51, "sm_mhz": 2535.0, "temp_c": 38.88, "pressure_level": null}
+{"kind": "memory", "t": 1796479482.9477918, "vram_bytes": 6742343680, "rss_bytes": 8434712576, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479482.9477918, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 67.35, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479483.1978776, "vram_bytes": 6742343680, "rss_bytes": 8773808128, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479483.1978776, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 12.0, "power_w": 67.8, "sm_mhz": 2535.0, "temp_c": 38.96, "pressure_level": null}
+{"kind": "memory", "t": 1796479483.447903, "vram_bytes": 6742343680, "rss_bytes": 9115643904, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479483.447903, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 14.0, "power_w": 67.94, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479483.697973, "vram_bytes": 6742343680, "rss_bytes": 9445916672, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479483.697973, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 13.0, "power_w": 68.26, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479483.9480662, "vram_bytes": 6742343680, "rss_bytes": 9778753536, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479483.9480662, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 67.64, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479484.1981506, "vram_bytes": 6742343680, "rss_bytes": 10095861760, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479484.1981506, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 14.0, "power_w": 67.57, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479484.4482355, "vram_bytes": 6742343680, "rss_bytes": 10409508864, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479484.4482355, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 13.0, "power_w": 67.53, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479484.698382, "vram_bytes": 6742343680, "rss_bytes": 10752811008, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479484.698382, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 67.6, "sm_mhz": 2535.0, "temp_c": 38.93, "pressure_level": null}
+{"kind": "memory", "t": 1796479484.9484684, "vram_bytes": 6742343680, "rss_bytes": 11104313344, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479484.9484684, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 67.53, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479485.1985488, "vram_bytes": 6742343680, "rss_bytes": 11462840320, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479485.1985488, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 14.0, "power_w": 67.43, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479485.4486172, "vram_bytes": 6742343680, "rss_bytes": 11817619456, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479485.4486172, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 67.46, "sm_mhz": 2535.0, "temp_c": 38.91, "pressure_level": null}
+{"kind": "sse", "t": 1796479485.6449857, "rep": "cold", "data": {"content": "```", "tokens": [null]}}
+{"kind": "sse", "t": 1796479485.6958947, "rep": "cold", "data": {"content": "html", "tokens": [null]}}
+{"kind": "memory", "t": 1796479485.6987169, "vram_bytes": 6742343680, "rss_bytes": 12022407168, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479485.6987169, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 8.0, "power_w": 67.89, "sm_mhz": 2535.0, "temp_c": 38.99, "pressure_level": null}
+{"kind": "sse", "t": 1796479485.7694566, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479485.7944486, "rep": "cold", "data": {"content": "<!", "tokens": [null]}}
+{"kind": "sse", "t": 1796479485.834471, "rep": "cold", "data": {"content": "DOCTYPE", "tokens": [null]}}
+{"kind": "sse", "t": 1796479485.8764746, "rep": "cold", "data": {"content": " html", "tokens": [null]}}
+{"kind": "sse", "t": 1796479485.9334753, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479485.9656918, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "memory", "t": 1796479485.9488094, "vram_bytes": 6742343680, "rss_bytes": 12232830976, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479485.9488094, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 18.0, "power_w": 70.58, "sm_mhz": 2535.0, "temp_c": 39.33, "pressure_level": null}
+{"kind": "sse", "t": 1796479486.0025523, "rep": "cold", "data": {"content": "<html", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.0439348, "rep": "cold", "data": {"content": " lang", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.161465, "rep": "cold", "data": {"content": "=\"", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.2083979, "rep": "cold", "data": {"content": "en", "tokens": [null]}}
+{"kind": "memory", "t": 1796479486.1989117, "vram_bytes": 6742343680, "rss_bytes": 12383825920, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479486.1989117, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 5.0, "power_w": 73.75, "sm_mhz": 2535.0, "temp_c": 39.39, "pressure_level": null}
+{"kind": "sse", "t": 1796479486.2425249, "rep": "cold", "data": {"content": "\">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.2709324, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.3045144, "rep": "cold", "data": {"content": "<head", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.337204, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.3651702, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.4188893, "rep": "cold", "data": {"content": "<meta", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.451803, "rep": "cold", "data": {"content": " charset", "tokens": [null]}}
+{"kind": "memory", "t": 1796479486.4490137, "vram_bytes": 6742343680, "rss_bytes": 12565643264, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479486.4490137, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 21.0, "power_w": 77.15, "sm_mhz": 2535.0, "temp_c": 39.73, "pressure_level": null}
+{"kind": "sse", "t": 1796479486.5056343, "rep": "cold", "data": {"content": "=\"", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.5316577, "rep": "cold", "data": {"content": "UTF", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.5635195, "rep": "cold", "data": {"content": "-", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.595646, "rep": "cold", "data": {"content": "8", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.629469, "rep": "cold", "data": {"content": "\">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.656895, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.6894803, "rep": "cold", "data": {"content": "<title", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.7347004, "rep": "cold", "data": {"content": ">T", "tokens": [null]}}
+{"kind": "memory", "t": 1796479486.699108, "vram_bytes": 6742343680, "rss_bytes": 12731027456, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479486.699108, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 20.0, "power_w": 82.08, "sm_mhz": 2535.0, "temp_c": 39.71, "pressure_level": null}
+{"kind": "sse", "t": 1796479486.775913, "rep": "cold", "data": {"content": "et", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.8012412, "rep": "cold", "data": {"content": "ris", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.8246212, "rep": "cold", "data": {"content": "</", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.856621, "rep": "cold", "data": {"content": "title", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.8862617, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.9126241, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.9523473, "rep": "cold", "data": {"content": "<style", "tokens": [null]}}
+{"kind": "sse", "t": 1796479486.983881, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "memory", "t": 1796479486.949224, "vram_bytes": 6742343680, "rss_bytes": 12898537472, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479486.949224, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 21.0, "power_w": 84.45, "sm_mhz": 2535.0, "temp_c": 39.82, "pressure_level": null}
+{"kind": "sse", "t": 1796479487.033477, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.0574858, "rep": "cold", "data": {"content": "*", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.0864801, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.1218765, "rep": "cold", "data": {"content": " margin", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.1644738, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.1916676, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "memory", "t": 1796479487.1992877, "vram_bytes": 6742343680, "rss_bytes": 13059186688, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479487.1992877, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 20.0, "power_w": 85.59, "sm_mhz": 2535.0, "temp_c": 39.85, "pressure_level": null}
+{"kind": "sse", "t": 1796479487.2737286, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.3208568, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.3579793, "rep": "cold", "data": {"content": " padding", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.4097857, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.435978, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.466387, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479487.449354, "vram_bytes": 6742343680, "rss_bytes": 13158580224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479487.449354, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 12.0, "power_w": 86.43, "sm_mhz": 2535.0, "temp_c": 39.73, "pressure_level": null}
+{"kind": "sse", "t": 1796479487.4929438, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.5234025, "rep": "cold", "data": {"content": " box", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.551716, "rep": "cold", "data": {"content": "-sizing", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.6182253, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.695938, "rep": "cold", "data": {"content": " border", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.7210822, "rep": "cold", "data": {"content": "-box", "tokens": [null]}}
+{"kind": "memory", "t": 1796479487.699428, "vram_bytes": 6742343680, "rss_bytes": 13277122560, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479487.699428, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 13.0, "power_w": 85.96, "sm_mhz": 2535.0, "temp_c": 39.68, "pressure_level": null}
+{"kind": "sse", "t": 1796479487.748665, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.7786431, "rep": "cold", "data": {"content": " }", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.8429735, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.8704822, "rep": "cold", "data": {"content": "body", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.8956792, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.9214132, "rep": "cold", "data": {"content": " background", "tokens": [null]}}
+{"kind": "sse", "t": 1796479487.9462173, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "memory", "t": 1796479487.9494998, "vram_bytes": 6742343680, "rss_bytes": 13388615680, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479487.9494998, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 14.0, "power_w": 84.82, "sm_mhz": 2535.0, "temp_c": 39.88, "pressure_level": null}
+{"kind": "sse", "t": 1796479488.0091064, "rep": "cold", "data": {"content": " #", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.0654821, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.1035397, "rep": "cold", "data": {"content": "a", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.1517174, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.1818163, "rep": "cold", "data": {"content": "a", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.2333622, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "memory", "t": 1796479488.199523, "vram_bytes": 6742343680, "rss_bytes": 13576843264, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479488.199523, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 84.04, "sm_mhz": 2535.0, "temp_c": 39.71, "pressure_level": null}
+{"kind": "sse", "t": 1796479488.2638347, "rep": "cold", "data": {"content": "e", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.3013964, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.3248205, "rep": "cold", "data": {"content": " display", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.3560908, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.4600222, "rep": "cold", "data": {"content": " flex", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.4860713, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "memory", "t": 1796479488.4496047, "vram_bytes": 6742343680, "rss_bytes": 13665009664, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479488.4496047, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 22.0, "power_w": 84.34, "sm_mhz": 2535.0, "temp_c": 39.62, "pressure_level": null}
+{"kind": "sse", "t": 1796479488.5082273, "rep": "cold", "data": {"content": " justify", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.5428598, "rep": "cold", "data": {"content": "-content", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.5674043, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.5894387, "rep": "cold", "data": {"content": " center", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.614918, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.6392941, "rep": "cold", "data": {"content": " align", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.66906, "rep": "cold", "data": {"content": "-items", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.6914904, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.7144854, "rep": "cold", "data": {"content": " center", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.7354815, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "memory", "t": 1796479488.6997113, "vram_bytes": 6742343680, "rss_bytes": 13802860544, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479488.6997113, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 27.0, "power_w": 84.89, "sm_mhz": 2535.0, "temp_c": 39.99, "pressure_level": null}
+{"kind": "sse", "t": 1796479488.758483, "rep": "cold", "data": {"content": " height", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.8277202, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.8487258, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.9095285, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.9478788, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479488.9704251, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479488.9498093, "vram_bytes": 6742343680, "rss_bytes": 13879386112, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479488.9498093, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 86.54, "sm_mhz": 2535.0, "temp_c": 39.62, "pressure_level": null}
+{"kind": "sse", "t": 1796479489.0024545, "rep": "cold", "data": {"content": "vh", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.0279832, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.0485375, "rep": "cold", "data": {"content": " font", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.0705643, "rep": "cold", "data": {"content": "-family", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.0939143, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.1153007, "rep": "cold", "data": {"content": " '", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.1390474, "rep": "cold", "data": {"content": "Courier", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.1657145, "rep": "cold", "data": {"content": " New", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.190086, "rep": "cold", "data": {"content": "',", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.211926, "rep": "cold", "data": {"content": " mon", "tokens": [null]}}
+{"kind": "memory", "t": 1796479489.1998827, "vram_bytes": 6742343680, "rss_bytes": 13983653888, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479489.1998827, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 29.0, "power_w": 88.39, "sm_mhz": 2535.0, "temp_c": 40.22, "pressure_level": null}
+{"kind": "sse", "t": 1796479489.2510962, "rep": "cold", "data": {"content": "ospace", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.2728212, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.3052151, "rep": "cold", "data": {"content": " }", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.3292186, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.3553061, "rep": "cold", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.380581, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.4002128, "rep": "cold", "data": {"content": " display", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.4707568, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.4907582, "rep": "cold", "data": {"content": " block", "tokens": [null]}}
+{"kind": "memory", "t": 1796479489.4499807, "vram_bytes": 6742343680, "rss_bytes": 14076526592, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479489.4499807, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 25.0, "power_w": 90.24, "sm_mhz": 2535.0, "temp_c": 40.02, "pressure_level": null}
+{"kind": "sse", "t": 1796479489.5239968, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.546786, "rep": "cold", "data": {"content": " }", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.569541, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.600504, "rep": "cold", "data": {"content": "</", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.622486, "rep": "cold", "data": {"content": "style", "tokens": [null]}}
+{"kind": "memory", "t": 1796479489.70008, "vram_bytes": 6742343680, "rss_bytes": 14132695040, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479489.70008, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 26.0, "power_w": 92.14, "sm_mhz": 2535.0, "temp_c": 40.19, "pressure_level": null}
+{"kind": "sse", "t": 1796479489.8057122, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.8344834, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.8574812, "rep": "cold", "data": {"content": "</", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.8824792, "rep": "cold", "data": {"content": "head", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.9074745, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.9334805, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.9534838, "rep": "cold", "data": {"content": "<body", "tokens": [null]}}
+{"kind": "sse", "t": 1796479489.9782035, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "memory", "t": 1796479489.9501522, "vram_bytes": 6742343680, "rss_bytes": 14179119104, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479489.9501522, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 10.0, "power_w": 87.55, "sm_mhz": 2535.0, "temp_c": 39.85, "pressure_level": null}
+{"kind": "sse", "t": 1796479490.0006568, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.0198843, "rep": "cold", "data": {"content": "<", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.0426893, "rep": "cold", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.0676713, "rep": "cold", "data": {"content": " id", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.1649015, "rep": "cold", "data": {"content": "=\"", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.1877124, "rep": "cold", "data": {"content": "game", "tokens": [null]}}
+{"kind": "memory", "t": 1796479490.2002294, "vram_bytes": 6742343680, "rss_bytes": 14232109056, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479490.2002294, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 12.0, "power_w": 89.07, "sm_mhz": 2535.0, "temp_c": 40.22, "pressure_level": null}
+{"kind": "sse", "t": 1796479490.260777, "rep": "cold", "data": {"content": "\"></", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.29448, "rep": "cold", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.3198686, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.3427215, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.3764884, "rep": "cold", "data": {"content": "<script", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.4040456, "rep": "cold", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.4240134, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.4654336, "rep": "cold", "data": {"content": "//", "tokens": [null]}}
+{"kind": "memory", "t": 1796479490.4503658, "vram_bytes": 6742343680, "rss_bytes": 14279749632, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479490.4503658, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 21.0, "power_w": 87.07, "sm_mhz": 2535.0, "temp_c": 39.82, "pressure_level": null}
+{"kind": "sse", "t": 1796479490.494928, "rep": "cold", "data": {"content": " ===", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.5205865, "rep": "cold", "data": {"content": " CONSTANTS", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.5485904, "rep": "cold", "data": {"content": " ===", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.5685115, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.586922, "rep": "cold", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.6095502, "rep": "cold", "data": {"content": " COL", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.6346998, "rep": "cold", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.7034626, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "memory", "t": 1796479490.7004404, "vram_bytes": 6742343680, "rss_bytes": 14388596736, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479490.7004404, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 29.0, "power_w": 87.83, "sm_mhz": 2535.0, "temp_c": 40.25, "pressure_level": null}
+{"kind": "sse", "t": 1796479490.7643647, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.7865634, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.8083136, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.8426697, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.8680658, "rep": "cold", "data": {"content": " ROW", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.892294, "rep": "cold", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.9143426, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.9356437, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.9573598, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479490.9807365, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479490.9505439, "vram_bytes": 6742343680, "rss_bytes": 14473031680, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479490.9505439, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 19.0, "power_w": 87.87, "sm_mhz": 2535.0, "temp_c": 40.08, "pressure_level": null}
+{"kind": "sse", "t": 1796479491.032478, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.0529897, "rep": "cold", "data": {"content": " BLOCK", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.0722182, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.1349707, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.154052, "rep": "cold", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.1758704, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479491.2006311, "vram_bytes": 6742343680, "rss_bytes": 14524993536, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479491.2006311, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 19.0, "power_w": 88.17, "sm_mhz": 2535.0, "temp_c": 40.42, "pressure_level": null}
+{"kind": "sse", "t": 1796479491.2480931, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.2697926, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.2900314, "rep": "cold", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.3102791, "rep": "cold", "data": {"content": " SID", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.331827, "rep": "cold", "data": {"content": "EB", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.3522573, "rep": "cold", "data": {"content": "AR", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.3731234, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.393691, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.4174833, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.4355757, "rep": "cold", "data": {"content": "6", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.4573412, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.4774673, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "memory", "t": 1796479491.4507298, "vram_bytes": 6742343680, "rss_bytes": 14587084800, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479491.4507298, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 31.0, "power_w": 90.22, "sm_mhz": 2535.0, "temp_c": 40.42, "pressure_level": null}
+{"kind": "sse", "t": 1796479491.4977438, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.5194764, "rep": "cold", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.5414813, "rep": "cold", "data": {"content": " canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.564486, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.5924718, "rep": "cold", "data": {"content": " document", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.6126328, "rep": "cold", "data": {"content": ".getElementById", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.6657403, "rep": "cold", "data": {"content": "('", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.6921608, "rep": "cold", "data": {"content": "game", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.7287014, "rep": "cold", "data": {"content": "');", "tokens": [null]}}
+{"kind": "memory", "t": 1796479491.7008207, "vram_bytes": 6742343680, "rss_bytes": 14664077312, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479491.7008207, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 24.0, "power_w": 92.28, "sm_mhz": 2535.0, "temp_c": 40.36, "pressure_level": null}
+{"kind": "sse", "t": 1796479491.7523832, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.775304, "rep": "cold", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.8074865, "rep": "cold", "data": {"content": " ctx", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.8365524, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.8583627, "rep": "cold", "data": {"content": " canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.8823798, "rep": "cold", "data": {"content": ".getContext", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.9086034, "rep": "cold", "data": {"content": "('", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.9270368, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.9483798, "rep": "cold", "data": {"content": "d", "tokens": [null]}}
+{"kind": "sse", "t": 1796479491.980539, "rep": "cold", "data": {"content": "');", "tokens": [null]}}
+{"kind": "memory", "t": 1796479491.9508934, "vram_bytes": 6742343680, "rss_bytes": 14749818880, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479491.9508934, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 24.0, "power_w": 92.55, "sm_mhz": 2535.0, "temp_c": 40.19, "pressure_level": null}
+{"kind": "sse", "t": 1796479492.002297, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.036098, "rep": "cold", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.065264, "rep": "cold", "data": {"content": ".width", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.0925112, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.1188989, "rep": "cold", "data": {"content": " COL", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.143883, "rep": "cold", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.1633508, "rep": "cold", "data": {"content": " *", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.194984, "rep": "cold", "data": {"content": " BLOCK", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.2184315, "rep": "cold", "data": {"content": " +", "tokens": [null]}}
+{"kind": "memory", "t": 1796479492.2009354, "vram_bytes": 6742343680, "rss_bytes": 14867238912, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479492.2009354, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 23.0, "power_w": 93.47, "sm_mhz": 2535.0, "temp_c": 40.25, "pressure_level": null}
+{"kind": "sse", "t": 1796479492.2540307, "rep": "cold", "data": {"content": " SID", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.2813787, "rep": "cold", "data": {"content": "EB", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.3033187, "rep": "cold", "data": {"content": "AR", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.3278341, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.3501937, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.3709533, "rep": "cold", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.3916712, "rep": "cold", "data": {"content": ".height", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.4184017, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.4372103, "rep": "cold", "data": {"content": " ROW", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.4574807, "rep": "cold", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.4776793, "rep": "cold", "data": {"content": " *", "tokens": [null]}}
+{"kind": "memory", "t": 1796479492.451029, "vram_bytes": 6742343680, "rss_bytes": 14951985152, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479492.451029, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 24.0, "power_w": 95.22, "sm_mhz": 2535.0, "temp_c": 40.45, "pressure_level": null}
+{"kind": "sse", "t": 1796479492.4981313, "rep": "cold", "data": {"content": " BLOCK", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.560425, "rep": "cold", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.5791514, "rep": "cold", "data": {"content": "\n\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479492.6302757, "rep": "cold", "data": {"content": "//", "tokens": [null]}}
+{"kind": "memory", "t": 1796479492.7011156, "vram_bytes": 6742343680, "rss_bytes": 14968627200, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479492.7011156, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 18.0, "power_w": 93.02, "sm_mhz": 2535.0, "temp_c": 40.16, "pressure_level": null}
+{"kind": "sse", "t": 1796479492.758257, "rep": "cold", "data": {"content": " Tet", "tokens": [null]}}
+{"kind": "memory", "t": 1796479492.951206, "vram_bytes": 6742343680, "rss_bytes": 14976057344, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479492.951206, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 6.0, "power_w": 89.66, "sm_mhz": 2535.0, "temp_c": 39.36, "pressure_level": null}
+{"kind": "sse", "t": 1796479493.0647213, "rep": "cold", "data": {"content": "rom", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.1574924, "rep": "cold", "data": {"content": "ino", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.1884775, "rep": "cold", "data": {"content": " shapes", "tokens": [null]}}
+{"kind": "memory", "t": 1796479493.201312, "vram_bytes": 6742343680, "rss_bytes": 14974750720, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479493.201312, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 2.0, "power_w": 82.35, "sm_mhz": 2535.0, "temp_c": 39.39, "pressure_level": null}
+{"kind": "sse", "t": 1796479493.2440708, "rep": "cold", "data": {"content": " (", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.2936406, "rep": "cold", "data": {"content": "each", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.3364244, "rep": "cold", "data": {"content": " rotation", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.3645637, "rep": "cold", "data": {"content": " state", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.394726, "rep": "cold", "data": {"content": ")", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.419735, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.4388194, "rep": "cold", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.458339, "rep": "cold", "data": {"content": " SH", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.4791617, "rep": "cold", "data": {"content": "AP", "tokens": [null]}}
+{"kind": "memory", "t": 1796479493.4514213, "vram_bytes": 6742343680, "rss_bytes": 15005331456, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479493.4514213, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 15.0, "power_w": 80.43, "sm_mhz": 2535.0, "temp_c": 39.91, "pressure_level": null}
+{"kind": "sse", "t": 1796479493.5006552, "rep": "cold", "data": {"content": "ES", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.5204222, "rep": "cold", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.5468287, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.5672276, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.5875728, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.610591, "rep": "cold", "data": {"content": " I", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.6359947, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.655899, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.6742628, "rep": "cold", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.6958756, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "memory", "t": 1796479493.7015054, "vram_bytes": 6742343680, "rss_bytes": 15026958336, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479493.7015054, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 29.0, "power_w": 81.36, "sm_mhz": 2535.0, "temp_c": 40.36, "pressure_level": null}
+{"kind": "sse", "t": 1796479493.7494977, "rep": "cold", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.7864788, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.8074818, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.8310037, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.8538663, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.880783, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.9041677, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.9226196, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479493.9463956, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479493.9515905, "vram_bytes": 6742343680, "rss_bytes": 15057551360, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479493.9515905, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 24.0, "power_w": 83.94, "sm_mhz": 2535.0, "temp_c": 40.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479494.0036802, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.023347, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.0457582, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.0782642, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.101366, "rep": "cold", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.1247287, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.14504, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.1672227, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.187381, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.2111158, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.2307174, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479494.2016857, "vram_bytes": 6742343680, "rss_bytes": 15072976896, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479494.2016857, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 25.0, "power_w": 90.53, "sm_mhz": 2535.0, "temp_c": 40.05, "pressure_level": null}
+{"kind": "sse", "t": 1796479494.2537327, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.2749527, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.2979097, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.3222804, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.3419676, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.361387, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.3849394, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.4055395, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.425072, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.4459522, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.4714615, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479494.4517622, "vram_bytes": 6742343680, "rss_bytes": 15098331136, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479494.4517622, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 28.0, "power_w": 94.71, "sm_mhz": 2535.0, "temp_c": 40.45, "pressure_level": null}
+{"kind": "sse", "t": 1796479494.5042994, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.5226057, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.560439, "rep": "cold", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.5787106, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.6000204, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.6471698, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.6678329, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.6895123, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.707489, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.7274852, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479494.7018523, "vram_bytes": 6742343680, "rss_bytes": 15108984832, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479494.7018523, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 23.0, "power_w": 95.83, "sm_mhz": 2535.0, "temp_c": 40.33, "pressure_level": null}
+{"kind": "sse", "t": 1796479494.7484753, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.7684765, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.78748, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.810486, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.828814, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.8487055, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.8669798, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.889521, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.9108565, "rep": "cold", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.9365144, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.954654, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479494.973605, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "memory", "t": 1796479494.951892, "vram_bytes": 6742343680, "rss_bytes": 15130476544, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479494.951892, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 31.0, "power_w": 96.91, "sm_mhz": 2535.0, "temp_c": 40.62, "pressure_level": null}
+{"kind": "sse", "t": 1796479494.9977381, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.0191498, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.0410807, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.0600615, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.080031, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.0991287, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.1189415, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.1381588, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.1567245, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.177314, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.1988626, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.2181385, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479495.2019873, "vram_bytes": 6742343680, "rss_bytes": 15133200384, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479495.2019873, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 33.0, "power_w": 99.32, "sm_mhz": 2535.0, "temp_c": 40.5, "pressure_level": null}
+{"kind": "sse", "t": 1796479495.2597184, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.278562, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.2966015, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.3164086, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.3390992, "rep": "cold", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.3594291, "rep": "cold", "data": {"content": "]]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.3785768, "rep": "cold", "data": {"content": "],", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.3964505, "rep": "cold", "data": {"content": " color", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.4159677, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.436888, "rep": "cold", "data": {"content": " '#", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.45522, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479495.4520824, "vram_bytes": 6742343680, "rss_bytes": 15166402560, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479495.4520824, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 29.0, "power_w": 99.51, "sm_mhz": 2535.0, "temp_c": 40.54, "pressure_level": null}
+{"kind": "sse", "t": 1796479495.5000632, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.5226762, "rep": "cold", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.5426033, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.5620508, "rep": "cold", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.5805345, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.6001463, "rep": "cold", "data": {"content": "'", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.6235948, "rep": "cold", "data": {"content": " },", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.6426384, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.6605408, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.6791081, "rep": "cold", "data": {"content": " O", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.6970818, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.7391627, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "memory", "t": 1796479495.7021754, "vram_bytes": 6742343680, "rss_bytes": 15174942720, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479495.7021754, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 32.0, "power_w": 100.13, "sm_mhz": 2535.0, "temp_c": 40.54, "pressure_level": null}
+{"kind": "sse", "t": 1796479495.7619407, "rep": "cold", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.7827153, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.8029604, "rep": "cold", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.8275166, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.8464797, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.876488, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.894316, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.9124272, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.9428782, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.9634874, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479495.9822845, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479495.9522598, "vram_bytes": 6742343680, "rss_bytes": 15194791936, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479495.9522598, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 30.0, "power_w": 100.67, "sm_mhz": 2535.0, "temp_c": 40.33, "pressure_level": null}
+{"kind": "sse", "t": 1796479496.0205548, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.039167, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.058967, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.0785458, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.0978353, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.1163852, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.136669, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.155285, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.1748166, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.1939948, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.21314, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.2319438, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479496.2023332, "vram_bytes": 6742343680, "rss_bytes": 15208525824, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479496.2023332, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 34.0, "power_w": 100.13, "sm_mhz": 2535.0, "temp_c": 40.5, "pressure_level": null}
+{"kind": "sse", "t": 1796479496.2501829, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.2689764, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.2874737, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.3054857, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.3239775, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.3420138, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.3607829, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.3785634, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.3977666, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.416403, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.4357214, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.4876547, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479496.4524043, "vram_bytes": 6742343680, "rss_bytes": 15216472064, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479496.4524043, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 34.0, "power_w": 100.92, "sm_mhz": 2535.0, "temp_c": 40.73, "pressure_level": null}
+{"kind": "sse", "t": 1796479496.506696, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.5269034, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.5454984, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.5639215, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.584147, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.6033583, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.621373, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.6399953, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.6583495, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.6772704, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.6963394, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.7272234, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479496.7024872, "vram_bytes": 6742343680, "rss_bytes": 15230775296, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479496.7024872, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 33.0, "power_w": 101.47, "sm_mhz": 2535.0, "temp_c": 40.7, "pressure_level": null}
+{"kind": "sse", "t": 1796479496.747891, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.7669604, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.7851367, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.803733, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.8220406, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.8416712, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.8593903, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.8784566, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.8967116, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.9153492, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.934596, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.9543877, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.972881, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479496.993077, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479496.9526057, "vram_bytes": 6742343680, "rss_bytes": 15248539648, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479496.9526057, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 33.0, "power_w": 101.93, "sm_mhz": 2535.0, "temp_c": 40.7, "pressure_level": null}
+{"kind": "sse", "t": 1796479497.0113568, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.029432, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.066881, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.0848312, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.1025136, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.1544654, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.1722481, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.1900375, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.2170942, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.2366195, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479497.2026834, "vram_bytes": 6742343680, "rss_bytes": 15251914752, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479497.2026834, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 19.0, "power_w": 102.26, "sm_mhz": 2535.0, "temp_c": 40.59, "pressure_level": null}
+{"kind": "sse", "t": 1796479497.2548838, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.2751892, "rep": "cold", "data": {"content": "]]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.2936351, "rep": "cold", "data": {"content": "],", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.312176, "rep": "cold", "data": {"content": " color", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.3309393, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.349487, "rep": "cold", "data": {"content": " '#", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.3703349, "rep": "cold", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.3882875, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.40834, "rep": "cold", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.4265249, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.4449117, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.4641347, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.4835806, "rep": "cold", "data": {"content": "'", "tokens": [null]}}
+{"kind": "memory", "t": 1796479497.4527817, "vram_bytes": 6742343680, "rss_bytes": 15264108544, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479497.4527817, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 34.0, "power_w": 101.73, "sm_mhz": 2535.0, "temp_c": 40.65, "pressure_level": null}
+{"kind": "sse", "t": 1796479497.5038958, "rep": "cold", "data": {"content": " },", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.5221941, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.5416691, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.560319, "rep": "cold", "data": {"content": " T", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.5788553, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.5973756, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.6152284, "rep": "cold", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.6362062, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.6549802, "rep": "cold", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.6727133, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.6904953, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.7089808, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.727438, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479497.702868, "vram_bytes": 6742343680, "rss_bytes": 15277125632, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479497.702868, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 101.73, "sm_mhz": 2535.0, "temp_c": 40.79, "pressure_level": null}
+{"kind": "sse", "t": 1796479497.751638, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.7697306, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.787799, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.8066993, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.8243997, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.8435004, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.8612614, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.8810422, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.8991897, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.9189928, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.937611, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.9605157, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479497.983442, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479497.9529502, "vram_bytes": 6742343680, "rss_bytes": 15284965376, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479497.9529502, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 33.0, "power_w": 103.32, "sm_mhz": 2535.0, "temp_c": 40.85, "pressure_level": null}
+{"kind": "sse", "t": 1796479498.0038683, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.0227866, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.041825, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.059527, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.0772734, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.094979, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.1127357, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.1319861, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.1497605, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.1675222, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.1854258, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.2047806, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.224087, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.2423496, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "memory", "t": 1796479498.2030344, "vram_bytes": 6742343680, "rss_bytes": 15273996288, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479498.2030344, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 103.37, "sm_mhz": 2535.0, "temp_c": 40.82, "pressure_level": null}
+{"kind": "sse", "t": 1796479498.2602851, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.2779875, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.2956748, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.314705, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.3333921, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.3520548, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.3700716, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.389337, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.408448, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.42629, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.4445565, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.464542, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.4830647, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479498.4531152, "vram_bytes": 6742343680, "rss_bytes": 15293886464, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479498.4531152, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 105.73, "sm_mhz": 2535.0, "temp_c": 40.91, "pressure_level": null}
+{"kind": "sse", "t": 1796479498.5024598, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.521585, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.5434806, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.5624533, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.5794232, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.5974607, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.6154954, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.6334665, "rep": "cold", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.652947, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.6712272, "rep": "cold", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.6912131, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.7095916, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.7287157, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479498.7031913, "vram_bytes": 6742343680, "rss_bytes": 15307145216, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479498.7031913, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 105.9, "sm_mhz": 2535.0, "temp_c": 40.85, "pressure_level": null}
+{"kind": "sse", "t": 1796479498.7472758, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.7653482, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.7879205, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.805811, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.823672, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.843079, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.8611085, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.8789032, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.8975506, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.9162083, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.9342456, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.9527102, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.9709291, "rep": "cold", "data": {"content": "]]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479498.9895282, "rep": "cold", "data": {"content": "],", "tokens": [null]}}
+{"kind": "memory", "t": 1796479498.9532616, "vram_bytes": 6742343680, "rss_bytes": 15313702912, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479498.9532616, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 33.0, "power_w": 105.5, "sm_mhz": 2535.0, "temp_c": 40.88, "pressure_level": null}
+{"kind": "sse", "t": 1796479499.0081618, "rep": "cold", "data": {"content": " color", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.0271788, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.0450032, "rep": "cold", "data": {"content": " '#", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.06336, "rep": "cold", "data": {"content": "a", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.081857, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.1020222, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.1206357, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.1401358, "rep": "cold", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.1591713, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.1794534, "rep": "cold", "data": {"content": "'", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.1984913, "rep": "cold", "data": {"content": " },", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.217482, "rep": "cold", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.2364516, "rep": "cold", "data": {"content": " ", "tokens": [null]}}
+{"kind": "memory", "t": 1796479499.203346, "vram_bytes": 6742343680, "rss_bytes": 15328452608, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479499.203346, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 33.0, "power_w": 105.94, "sm_mhz": 2535.0, "temp_c": 40.91, "pressure_level": null}
+{"kind": "sse", "t": 1796479499.2552361, "rep": "cold", "data": {"content": " S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.274421, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.2926044, "rep": "cold", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.3110766, "rep": "cold", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.3310764, "rep": "cold", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.349436, "rep": "cold", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.367201, "rep": "cold", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.38514, "rep": "cold", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.403035, "rep": "cold", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.4210427, "rep": "cold", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479499.4389415, "rep": "cold", "data": {"content": "2", "tokens": [null]}}
+{"kind": "request_end", "t": 1796479499.4406781, "rep": "cold"}
+{"kind": "memory", "t": 1796479499.453391, "vram_bytes": 6742343680, "rss_bytes": 15330770944, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479499.453391, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 33.0, "power_w": 105.71, "sm_mhz": 2535.0, "temp_c": 41.08, "pressure_level": null}
+{"kind": "memory", "t": 1796479499.7034967, "vram_bytes": 6742343680, "rss_bytes": 15330770944, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479499.7034967, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 98.88, "sm_mhz": 2535.0, "temp_c": 39.79, "pressure_level": null}
+{"kind": "memory", "t": 1796479499.953869, "vram_bytes": 6742343680, "rss_bytes": 15330770944, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479499.953869, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 91.65, "sm_mhz": 2535.0, "temp_c": 39.48, "pressure_level": null}
+{"kind": "memory", "t": 1796479500.204198, "vram_bytes": 6742343680, "rss_bytes": 15330770944, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479500.204198, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 80.76, "sm_mhz": 2535.0, "temp_c": 39.42, "pressure_level": null}
+{"kind": "request_start", "t": 1796479500.4410691, "rep": "warm1"}
+{"kind": "memory", "t": 1796479500.4542694, "vram_bytes": 6742343680, "rss_bytes": 15332769792, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479500.4542694, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 73.83, "sm_mhz": 2535.0, "temp_c": 39.33, "pressure_level": null}
+{"kind": "sse", "t": 1796479500.56453, "rep": "warm1", "data": {"content": "```", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.584674, "rep": "warm1", "data": {"content": "html", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.6094682, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.6274455, "rep": "warm1", "data": {"content": "<!", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.6446495, "rep": "warm1", "data": {"content": "DOCTYPE", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.6639023, "rep": "warm1", "data": {"content": " html", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.6816776, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.699668, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.7177796, "rep": "warm1", "data": {"content": "<html", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.736141, "rep": "warm1", "data": {"content": " lang", "tokens": [null]}}
+{"kind": "memory", "t": 1796479500.7043796, "vram_bytes": 6742343680, "rss_bytes": 15330770944, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479500.7043796, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 29.0, "power_w": 69.47, "sm_mhz": 2535.0, "temp_c": 39.85, "pressure_level": null}
+{"kind": "sse", "t": 1796479500.754199, "rep": "warm1", "data": {"content": "=\"", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.7720878, "rep": "warm1", "data": {"content": "en", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.7899764, "rep": "warm1", "data": {"content": "\">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.807941, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.8258953, "rep": "warm1", "data": {"content": "<head", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.843796, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.8617835, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.879704, "rep": "warm1", "data": {"content": "<meta", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.8975558, "rep": "warm1", "data": {"content": " charset", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.9155157, "rep": "warm1", "data": {"content": "=\"", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.933532, "rep": "warm1", "data": {"content": "UTF", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.9518168, "rep": "warm1", "data": {"content": "-", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.9700193, "rep": "warm1", "data": {"content": "8", "tokens": [null]}}
+{"kind": "sse", "t": 1796479500.9886851, "rep": "warm1", "data": {"content": "\">", "tokens": [null]}}
+{"kind": "memory", "t": 1796479500.954452, "vram_bytes": 6742343680, "rss_bytes": 15331672064, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479500.954452, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 76.85, "sm_mhz": 2535.0, "temp_c": 40.68, "pressure_level": null}
+{"kind": "sse", "t": 1796479501.0065706, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.0245883, "rep": "warm1", "data": {"content": "<title", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.042533, "rep": "warm1", "data": {"content": ">T", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.0605872, "rep": "warm1", "data": {"content": "et", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.0785787, "rep": "warm1", "data": {"content": "ris", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.0965014, "rep": "warm1", "data": {"content": "</", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.1144636, "rep": "warm1", "data": {"content": "title", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.1323364, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.1506984, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.168833, "rep": "warm1", "data": {"content": "<style", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.1875427, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.2066493, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.226094, "rep": "warm1", "data": {"content": "*", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.2449954, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "memory", "t": 1796479501.204543, "vram_bytes": 6742343680, "rss_bytes": 15332442112, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479501.204543, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 87.99, "sm_mhz": 2535.0, "temp_c": 40.76, "pressure_level": null}
+{"kind": "sse", "t": 1796479501.2637472, "rep": "warm1", "data": {"content": " margin", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.28243, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.3010936, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.3197594, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.338615, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.3571072, "rep": "warm1", "data": {"content": " padding", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.3752441, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.3933485, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.411354, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.4291978, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.4470515, "rep": "warm1", "data": {"content": " box", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.4653783, "rep": "warm1", "data": {"content": "-sizing", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.4839292, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "memory", "t": 1796479501.4546103, "vram_bytes": 6742343680, "rss_bytes": 15329505280, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479501.4546103, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 34.0, "power_w": 95.03, "sm_mhz": 2535.0, "temp_c": 40.79, "pressure_level": null}
+{"kind": "sse", "t": 1796479501.5019922, "rep": "warm1", "data": {"content": " border", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.5209217, "rep": "warm1", "data": {"content": "-box", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.538859, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.5570874, "rep": "warm1", "data": {"content": " }", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.5753343, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.5933375, "rep": "warm1", "data": {"content": "body", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.6120963, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.6301658, "rep": "warm1", "data": {"content": " background", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.6484864, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.6664345, "rep": "warm1", "data": {"content": " #", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.6846857, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.7030377, "rep": "warm1", "data": {"content": "a", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.7215993, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.7405896, "rep": "warm1", "data": {"content": "a", "tokens": [null]}}
+{"kind": "memory", "t": 1796479501.704691, "vram_bytes": 6742343680, "rss_bytes": 15330422784, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479501.704691, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 105.6, "sm_mhz": 2535.0, "temp_c": 40.82, "pressure_level": null}
+{"kind": "sse", "t": 1796479501.7590644, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.7774959, "rep": "warm1", "data": {"content": "e", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.7961276, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.814425, "rep": "warm1", "data": {"content": " display", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.832814, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.8513255, "rep": "warm1", "data": {"content": " flex", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.8697753, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.8881266, "rep": "warm1", "data": {"content": " justify", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.906512, "rep": "warm1", "data": {"content": "-content", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.9245017, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.942466, "rep": "warm1", "data": {"content": " center", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.9606397, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479501.9787443, "rep": "warm1", "data": {"content": " align", "tokens": [null]}}
+{"kind": "memory", "t": 1796479501.9547596, "vram_bytes": 6742343680, "rss_bytes": 15331258368, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479501.9547596, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 106.49, "sm_mhz": 2535.0, "temp_c": 40.99, "pressure_level": null}
+{"kind": "sse", "t": 1796479501.9970179, "rep": "warm1", "data": {"content": "-items", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.0150385, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.0331416, "rep": "warm1", "data": {"content": " center", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.05099, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.0688043, "rep": "warm1", "data": {"content": " height", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.086821, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.104708, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.1225946, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.1404314, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.1581786, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.206914, "rep": "warm1", "data": {"content": "vh", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.2251709, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.243219, "rep": "warm1", "data": {"content": " font", "tokens": [null]}}
+{"kind": "memory", "t": 1796479502.2048366, "vram_bytes": 6742343680, "rss_bytes": 15331782656, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479502.2048366, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 106.47, "sm_mhz": 2535.0, "temp_c": 41.05, "pressure_level": null}
+{"kind": "sse", "t": 1796479502.2613802, "rep": "warm1", "data": {"content": "-family", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.2791944, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.2971747, "rep": "warm1", "data": {"content": " '", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.3150513, "rep": "warm1", "data": {"content": "Courier", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.332985, "rep": "warm1", "data": {"content": " New", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.350898, "rep": "warm1", "data": {"content": "',", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.368836, "rep": "warm1", "data": {"content": " mon", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.3867805, "rep": "warm1", "data": {"content": "ospace", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.4047465, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.4226768, "rep": "warm1", "data": {"content": " }", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.4405746, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.458344, "rep": "warm1", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.4766436, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.4947436, "rep": "warm1", "data": {"content": " display", "tokens": [null]}}
+{"kind": "memory", "t": 1796479502.4549193, "vram_bytes": 6742343680, "rss_bytes": 15328907264, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479502.4549193, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 105.6, "sm_mhz": 2535.0, "temp_c": 41.02, "pressure_level": null}
+{"kind": "sse", "t": 1796479502.5127544, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.5310707, "rep": "warm1", "data": {"content": " block", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.5491269, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.5829642, "rep": "warm1", "data": {"content": " }", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.6008794, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.6186934, "rep": "warm1", "data": {"content": "</", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.6365418, "rep": "warm1", "data": {"content": "style", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.6550167, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.6730382, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.6910996, "rep": "warm1", "data": {"content": "</", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.7093594, "rep": "warm1", "data": {"content": "head", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.728118, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.7464004, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "memory", "t": 1796479502.705027, "vram_bytes": 6742343680, "rss_bytes": 15329345536, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479502.705027, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 30.0, "power_w": 105.33, "sm_mhz": 2535.0, "temp_c": 40.59, "pressure_level": null}
+{"kind": "sse", "t": 1796479502.7641833, "rep": "warm1", "data": {"content": "<body", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.7818694, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.799668, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.8173814, "rep": "warm1", "data": {"content": "<", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.8350763, "rep": "warm1", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.8528032, "rep": "warm1", "data": {"content": " id", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.8705158, "rep": "warm1", "data": {"content": "=\"", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.8882575, "rep": "warm1", "data": {"content": "game", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.9060037, "rep": "warm1", "data": {"content": "\"></", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.9238067, "rep": "warm1", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.9416232, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.9597497, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.97779, "rep": "warm1", "data": {"content": "<script", "tokens": [null]}}
+{"kind": "sse", "t": 1796479502.9958751, "rep": "warm1", "data": {"content": ">", "tokens": [null]}}
+{"kind": "memory", "t": 1796479502.9550922, "vram_bytes": 6742343680, "rss_bytes": 15329349632, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479502.9550922, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 105.49, "sm_mhz": 2535.0, "temp_c": 40.96, "pressure_level": null}
+{"kind": "sse", "t": 1796479503.0135422, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.03125, "rep": "warm1", "data": {"content": "//", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.048985, "rep": "warm1", "data": {"content": " ===", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.0667176, "rep": "warm1", "data": {"content": " CONSTANTS", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.0844464, "rep": "warm1", "data": {"content": " ===", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.102158, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.11991, "rep": "warm1", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.1376865, "rep": "warm1", "data": {"content": " COL", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.1554208, "rep": "warm1", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.1731422, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.1908655, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.2087107, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.2266486, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.2453187, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479503.2051613, "vram_bytes": 6742343680, "rss_bytes": 15329349632, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479503.2051613, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 105.84, "sm_mhz": 2535.0, "temp_c": 41.11, "pressure_level": null}
+{"kind": "sse", "t": 1796479503.2637339, "rep": "warm1", "data": {"content": " ROW", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.2818015, "rep": "warm1", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.299523, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.3173423, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.3350875, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.352869, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.370608, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.3883936, "rep": "warm1", "data": {"content": " BLOCK", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.4061446, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.423957, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.4417298, "rep": "warm1", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.4596624, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.4776218, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.4956856, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "memory", "t": 1796479503.4552395, "vram_bytes": 6742343680, "rss_bytes": 15329353728, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479503.4552395, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 106.94, "sm_mhz": 2535.0, "temp_c": 41.02, "pressure_level": null}
+{"kind": "sse", "t": 1796479503.5134497, "rep": "warm1", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.5311913, "rep": "warm1", "data": {"content": " SID", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.5489295, "rep": "warm1", "data": {"content": "EB", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.566706, "rep": "warm1", "data": {"content": "AR", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.5844228, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.6021755, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.6199265, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.6377509, "rep": "warm1", "data": {"content": "6", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.6554854, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.6732063, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.690939, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.7087173, "rep": "warm1", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.7267284, "rep": "warm1", "data": {"content": " canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.744688, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "memory", "t": 1796479503.7053206, "vram_bytes": 6742343680, "rss_bytes": 15329353728, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479503.7053206, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 107.0, "sm_mhz": 2535.0, "temp_c": 41.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479503.7636306, "rep": "warm1", "data": {"content": " document", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.781652, "rep": "warm1", "data": {"content": ".getElementById", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.804443, "rep": "warm1", "data": {"content": "('", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.8254724, "rep": "warm1", "data": {"content": "game", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.8464324, "rep": "warm1", "data": {"content": "');", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.863825, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.8814416, "rep": "warm1", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.899147, "rep": "warm1", "data": {"content": " ctx", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.916884, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.934625, "rep": "warm1", "data": {"content": " canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.9523287, "rep": "warm1", "data": {"content": ".getContext", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.9701548, "rep": "warm1", "data": {"content": "('", "tokens": [null]}}
+{"kind": "sse", "t": 1796479503.988054, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "memory", "t": 1796479503.9554036, "vram_bytes": 6742343680, "rss_bytes": 15329361920, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479503.9554036, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 107.5, "sm_mhz": 2535.0, "temp_c": 41.02, "pressure_level": null}
+{"kind": "sse", "t": 1796479504.0060027, "rep": "warm1", "data": {"content": "d", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.02383, "rep": "warm1", "data": {"content": "');", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.041776, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.0594575, "rep": "warm1", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.0771568, "rep": "warm1", "data": {"content": ".width", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.0948944, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.112594, "rep": "warm1", "data": {"content": " COL", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.1302783, "rep": "warm1", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.1479962, "rep": "warm1", "data": {"content": " *", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.165683, "rep": "warm1", "data": {"content": " BLOCK", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.1833823, "rep": "warm1", "data": {"content": " +", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.201083, "rep": "warm1", "data": {"content": " SID", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.2191594, "rep": "warm1", "data": {"content": "EB", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.2371614, "rep": "warm1", "data": {"content": "AR", "tokens": [null]}}
+{"kind": "memory", "t": 1796479504.205447, "vram_bytes": 6742343680, "rss_bytes": 15329366016, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479504.205447, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.57, "sm_mhz": 2535.0, "temp_c": 41.05, "pressure_level": null}
+{"kind": "sse", "t": 1796479504.2549803, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.2727642, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.2904718, "rep": "warm1", "data": {"content": "canvas", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.308176, "rep": "warm1", "data": {"content": ".height", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.3259778, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.3436964, "rep": "warm1", "data": {"content": " ROW", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.3613806, "rep": "warm1", "data": {"content": "S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.3792825, "rep": "warm1", "data": {"content": " *", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.3976336, "rep": "warm1", "data": {"content": " BLOCK", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.4153714, "rep": "warm1", "data": {"content": ";", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.433385, "rep": "warm1", "data": {"content": "\n\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.4514809, "rep": "warm1", "data": {"content": "//", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.4697413, "rep": "warm1", "data": {"content": " Tet", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.488541, "rep": "warm1", "data": {"content": "rom", "tokens": [null]}}
+{"kind": "memory", "t": 1796479504.4555445, "vram_bytes": 6742343680, "rss_bytes": 15329374208, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479504.4555445, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.64, "sm_mhz": 2535.0, "temp_c": 41.08, "pressure_level": null}
+{"kind": "sse", "t": 1796479504.5065475, "rep": "warm1", "data": {"content": "ino", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.5246937, "rep": "warm1", "data": {"content": " shapes", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.542379, "rep": "warm1", "data": {"content": " (", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.5601113, "rep": "warm1", "data": {"content": "each", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.5779064, "rep": "warm1", "data": {"content": " rotation", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.5956407, "rep": "warm1", "data": {"content": " state", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.613392, "rep": "warm1", "data": {"content": ")", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.6311033, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.6488283, "rep": "warm1", "data": {"content": "const", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.6665542, "rep": "warm1", "data": {"content": " SH", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.6842575, "rep": "warm1", "data": {"content": "AP", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.7019737, "rep": "warm1", "data": {"content": "ES", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.7199838, "rep": "warm1", "data": {"content": " =", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.7380772, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "memory", "t": 1796479504.7056017, "vram_bytes": 6742343680, "rss_bytes": 15329378304, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479504.7056017, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.59, "sm_mhz": 2535.0, "temp_c": 41.08, "pressure_level": null}
+{"kind": "sse", "t": 1796479504.7559083, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.7736025, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.7912998, "rep": "warm1", "data": {"content": " I", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.8090086, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.8267853, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.8445556, "rep": "warm1", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.8622563, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.8799343, "rep": "warm1", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.8976085, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.9153068, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.9330385, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.9510617, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.969119, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479504.9873836, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479504.9556773, "vram_bytes": 6742343680, "rss_bytes": 15329382400, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479504.9556773, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.54, "sm_mhz": 2535.0, "temp_c": 41.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479505.0053992, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.0230691, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.0407646, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.0584638, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.0762112, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.0940669, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.11182, "rep": "warm1", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.1295002, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.1472151, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.1649098, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.182583, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.2002778, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.218461, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.2366073, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479505.2057657, "vram_bytes": 6742343680, "rss_bytes": 15329386496, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479505.2057657, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.84, "sm_mhz": 2535.0, "temp_c": 41.08, "pressure_level": null}
+{"kind": "sse", "t": 1796479505.254355, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.2720485, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.28973, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.3074517, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.3251588, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.342958, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.3606415, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.3783505, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.3959858, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.4137015, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.431371, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.4491596, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.467153, "rep": "warm1", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.4853647, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "memory", "t": 1796479505.4557996, "vram_bytes": 6742343680, "rss_bytes": 15329390592, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479505.4557996, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.82, "sm_mhz": 2535.0, "temp_c": 41.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479505.5031145, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.5208411, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.538632, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.5568273, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.5752501, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.593473, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.611406, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.6290944, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.6468613, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.6645727, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.6822615, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.7000053, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.718162, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.7362332, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479505.7058816, "vram_bytes": 6742343680, "rss_bytes": 15329394688, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479505.7058816, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.82, "sm_mhz": 2535.0, "temp_c": 41.08, "pressure_level": null}
+{"kind": "sse", "t": 1796479505.7540348, "rep": "warm1", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.7717268, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.7894797, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.8072326, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.8249028, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.842645, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.860334, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.8779757, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.8956714, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.9133644, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.9311428, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.948809, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.9668446, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479505.984762, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479505.9559526, "vram_bytes": 6742343680, "rss_bytes": 15329394688, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479505.9559526, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.82, "sm_mhz": 2535.0, "temp_c": 41.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479506.0025983, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.0204537, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.0385613, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.056252, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.074017, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.091714, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.109462, "rep": "warm1", "data": {"content": "3", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.1272519, "rep": "warm1", "data": {"content": "]]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.1455457, "rep": "warm1", "data": {"content": "],", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.163246, "rep": "warm1", "data": {"content": " color", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.180942, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.1986816, "rep": "warm1", "data": {"content": " '#", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.2167203, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.2346754, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479506.2060416, "vram_bytes": 6742343680, "rss_bytes": 15329402880, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479506.2060416, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 107.96, "sm_mhz": 2535.0, "temp_c": 41.08, "pressure_level": null}
+{"kind": "sse", "t": 1796479506.252681, "rep": "warm1", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.2702854, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.2879415, "rep": "warm1", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.305641, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.323314, "rep": "warm1", "data": {"content": "'", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.3410635, "rep": "warm1", "data": {"content": " },", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.358783, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.3764997, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.3941844, "rep": "warm1", "data": {"content": " O", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.4119034, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.429613, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.4473999, "rep": "warm1", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.4657402, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.4837577, "rep": "warm1", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479506.4561229, "vram_bytes": 6742343680, "rss_bytes": 15329402880, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479506.4561229, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 108.02, "sm_mhz": 2535.0, "temp_c": 41.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479506.5015326, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.5192478, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.5369585, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.554697, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.572479, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.5902386, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.6079624, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.625701, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.6434247, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.6610887, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.6787956, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.6965272, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.7145047, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.7324224, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479506.7061675, "vram_bytes": 6742343680, "rss_bytes": 15329411072, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479506.7061675, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 108.09, "sm_mhz": 2535.0, "temp_c": 41.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479506.7502658, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.7679954, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.7856836, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.8033931, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.8210814, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.8387802, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.856566, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.8742347, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.8919106, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.9096353, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.9274411, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.9454224, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.9636135, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479506.981716, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479506.9562418, "vram_bytes": 6742343680, "rss_bytes": 15329415168, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479506.9562418, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 108.15, "sm_mhz": 2535.0, "temp_c": 41.13, "pressure_level": null}
+{"kind": "sse", "t": 1796479506.999722, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.0204191, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.0350254, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.0528233, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.070546, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.088258, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.1059158, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.1236002, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.1412518, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.1589162, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.1766372, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.1943052, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.2120128, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.2299583, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479507.2063348, "vram_bytes": 6742343680, "rss_bytes": 15329415168, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479507.2063348, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 108.15, "sm_mhz": 2535.0, "temp_c": 41.16, "pressure_level": null}
+{"kind": "sse", "t": 1796479507.2479959, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.2665503, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.284298, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.3021734, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.3201928, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.3383002, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.3562446, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.3748782, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.393009, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.4107633, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.428466, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.4462485, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.4642782, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.4824963, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "memory", "t": 1796479507.4564126, "vram_bytes": 6742343680, "rss_bytes": 15329419264, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479507.4564126, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 108.18, "sm_mhz": 2535.0, "temp_c": 41.16, "pressure_level": null}
+{"kind": "sse", "t": 1796479507.5004103, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.518068, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.5357819, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.5535066, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.5712438, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.5889232, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.6065848, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.624261, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.6419775, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.659782, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.6775491, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.6953084, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.7133508, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.7312877, "rep": "warm1", "data": {"content": "]]", "tokens": [null]}}
+{"kind": "memory", "t": 1796479507.7064965, "vram_bytes": 6742343680, "rss_bytes": 15329427456, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479507.7064965, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 108.01, "sm_mhz": 2535.0, "temp_c": 41.16, "pressure_level": null}
+{"kind": "sse", "t": 1796479507.7493742, "rep": "warm1", "data": {"content": "],", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.7670426, "rep": "warm1", "data": {"content": " color", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.7847667, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.8025572, "rep": "warm1", "data": {"content": " '#", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.8202512, "rep": "warm1", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.8379233, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.8556097, "rep": "warm1", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.873363, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.8909934, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.9086757, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.9263492, "rep": "warm1", "data": {"content": "'", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.9440858, "rep": "warm1", "data": {"content": " },", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.9618745, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479507.9797785, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "memory", "t": 1796479507.956567, "vram_bytes": 6742343680, "rss_bytes": 15329435648, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479507.956567, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 108.08, "sm_mhz": 2535.0, "temp_c": 41.16, "pressure_level": null}
+{"kind": "sse", "t": 1796479507.9976702, "rep": "warm1", "data": {"content": " T", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.0155692, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.0336876, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.0513954, "rep": "warm1", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.0690837, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.0867982, "rep": "warm1", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.1045225, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.1222367, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.139969, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.1576898, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.1754696, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.1931736, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.2109609, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.2289145, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.246947, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "memory", "t": 1796479508.2065916, "vram_bytes": 6742343680, "rss_bytes": 15329439744, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479508.2065916, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 108.14, "sm_mhz": 2535.0, "temp_c": 41.25, "pressure_level": null}
+{"kind": "sse", "t": 1796479508.2646658, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.2823913, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.3001163, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.3178632, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.335554, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.3534794, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.394006, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.4160266, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.4372895, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.4556198, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.4740574, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.4923882, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479508.4566634, "vram_bytes": 6742343680, "rss_bytes": 15329443840, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479508.4566634, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 107.93, "sm_mhz": 2535.0, "temp_c": 40.88, "pressure_level": null}
+{"kind": "sse", "t": 1796479508.5109353, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.5291162, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.546953, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.5647147, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.582861, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.6014674, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.6202447, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.6385672, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.6575813, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.675584, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.6933181, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.7111788, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.7291746, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.7473092, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "memory", "t": 1796479508.7067506, "vram_bytes": 6742343680, "rss_bytes": 15329447936, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479508.7067506, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 34.0, "power_w": 106.92, "sm_mhz": 2535.0, "temp_c": 41.28, "pressure_level": null}
+{"kind": "sse", "t": 1796479508.7650564, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.7827618, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.800481, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.8182187, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.8359466, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.8536627, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.871488, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.8892174, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.9069626, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.924742, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.9425664, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.9605124, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.9788392, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479508.9974933, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "memory", "t": 1796479508.9568455, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479508.9568455, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 106.73, "sm_mhz": 2535.0, "temp_c": 41.16, "pressure_level": null}
+{"kind": "sse", "t": 1796479509.015453, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.0335107, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.05124, "rep": "warm1", "data": {"content": "]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.0690093, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.0867274, "rep": "warm1", "data": {"content": "[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.1044288, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.1221676, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.139862, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.157589, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.1753101, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.19302, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.2109964, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.2289343, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.2469423, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "memory", "t": 1796479509.206917, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479509.206917, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 36.0, "power_w": 106.76, "sm_mhz": 2535.0, "temp_c": 41.22, "pressure_level": null}
+{"kind": "sse", "t": 1796479509.264757, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.2824197, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.300124, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.3178833, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.3356085, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.3533933, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.3710864, "rep": "warm1", "data": {"content": "]]", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.388863, "rep": "warm1", "data": {"content": "],", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.406539, "rep": "warm1", "data": {"content": " color", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.4242704, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.4419823, "rep": "warm1", "data": {"content": " '#", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.459685, "rep": "warm1", "data": {"content": "a", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.4776917, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.495496, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "memory", "t": 1796479509.4569557, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479509.4569557, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 106.61, "sm_mhz": 2535.0, "temp_c": 41.19, "pressure_level": null}
+{"kind": "sse", "t": 1796479509.5132327, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.5309167, "rep": "warm1", "data": {"content": "f", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.548614, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.566317, "rep": "warm1", "data": {"content": "'", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.5840318, "rep": "warm1", "data": {"content": " },", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.6017582, "rep": "warm1", "data": {"content": "\n", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.61949, "rep": "warm1", "data": {"content": " ", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.6372287, "rep": "warm1", "data": {"content": " S", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.6550264, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.6727943, "rep": "warm1", "data": {"content": " {", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.690484, "rep": "warm1", "data": {"content": " shape", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.7082956, "rep": "warm1", "data": {"content": ":", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.7262402, "rep": "warm1", "data": {"content": " [[[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.7440853, "rep": "warm1", "data": {"content": "1", "tokens": [null]}}
+{"kind": "memory", "t": 1796479509.7070234, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479509.7070234, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 35.0, "power_w": 107.91, "sm_mhz": 2535.0, "temp_c": 41.19, "pressure_level": null}
+{"kind": "sse", "t": 1796479509.7618957, "rep": "warm1", "data": {"content": ",", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.7796104, "rep": "warm1", "data": {"content": "0", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.7973497, "rep": "warm1", "data": {"content": "],[", "tokens": [null]}}
+{"kind": "sse", "t": 1796479509.8151402, "rep": "warm1", "data": {"content": "2", "tokens": [null]}}
+{"kind": "request_end", "t": 1796479509.815242, "rep": "warm1"}
+{"kind": "memory", "t": 1796479509.9574745, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479509.9574745, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 29.0, "power_w": 107.54, "sm_mhz": 2535.0, "temp_c": 40.39, "pressure_level": null}
+{"kind": "memory", "t": 1796479510.2075732, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479510.2075732, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 96.38, "sm_mhz": 2535.0, "temp_c": 39.91, "pressure_level": null}
+{"kind": "memory", "t": 1796479510.4579637, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479510.4579637, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 88.68, "sm_mhz": 2535.0, "temp_c": 39.71, "pressure_level": null}
+{"kind": "memory", "t": 1796479510.7080595, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479510.7080595, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 77.16, "sm_mhz": 2535.0, "temp_c": 39.65, "pressure_level": null}
+{"kind": "memory", "t": 1796479510.9581506, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479510.9581506, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 73.37, "sm_mhz": 2535.0, "temp_c": 39.59, "pressure_level": null}
+{"kind": "memory", "t": 1796479511.2082376, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479511.2082376, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 73.37, "sm_mhz": 2535.0, "temp_c": 39.59, "pressure_level": null}
+{"kind": "memory", "t": 1796479511.4583147, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479511.4583147, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 73.37, "sm_mhz": 2535.0, "temp_c": 39.59, "pressure_level": null}
+{"kind": "memory", "t": 1796479511.7087905, "vram_bytes": 6742343680, "rss_bytes": 15329460224, "process_bytes": 6742343680}
+{"kind": "sys", "t": 1796479511.7087905, "gpu_in_use_bytes": 24288165888, "gpu_util_pct": 0.0, "power_w": 73.37, "sm_mhz": 2535.0, "temp_c": 39.59, "pressure_level": null}

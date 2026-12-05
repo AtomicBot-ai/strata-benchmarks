@@ -1,6 +1,6 @@
 # Strata benchmarks
 
-Speed, long-context and answer checks of [Strata](https://github.com/Niko1221/Strata) against llama.cpp, MLX and Ollama, run by the [Atomic Chat](https://atomic.chat) team. Each folder is one machine with its results, raw files and the exact launch flags.
+Speed, long-context and answer checks of [Strata](https://github.com/Niko1221/Strata) and our PolyStrata fork (Atomic Engine) against llama.cpp, MLX and Ollama, run by the [Atomic Chat](https://atomic.chat) team. Each folder is one machine with its results, raw files and the exact launch flags.
 
 ## Apple M5 Max, 64 GB (25 November 2026)
 
@@ -44,6 +44,23 @@ IQ3_S runs only on Strata in 64 GB. Qwen on mlx-lm (smallest MLX build 73 GB) an
 - `raw/memory.csv`: peak memory per run
 - `templates/inkling-nothink.jinja`: the Inkling chat template used with llama.cpp and mlx-lm so thinking stays off
 
-## NVIDIA
+## NVIDIA: Qwen4-35B-A3B on 7 cards (5 December 2026)
 
-Results from the NVIDIA machine will be added here.
+Folder: [`nvidia-7-cards-qwen4-35b-2026-12-05`](nvidia-7-cards-qwen4-35b-2026-12-05). What is where: [`README.md`](nvidia-7-cards-qwen4-35b-2026-12-05/README.md).
+
+Seven vast.ai containers: RTX 4060 8 GB, 4060 Ti 8 GB, 3060 12 GB, 4070 12 GB, 3090 24 GB, 4090 24 GB, 5090 32 GB.
+Engines: Atomic Engine (`strata-poly` from [AtomicBot-ai/atomic-engine](https://github.com/AtomicBot-ai/atomic-engine) at d4e2ec90f, our fork of [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata), which is built on Strata) and llama.cpp v1.1.1 (1579b02) on [AtomicChat Qwen4-35B-A3B](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-GGUF) AD-IQ3_S (31.09 GB). Strata 0.1.74 ran Unsloth UD-IQ3_XXS (28.7 GB) because it does not load AD-IQ3_S.
+
+One prompt (a Tetris game in one HTML file), 512 tokens out, temperature 0, thinking off. Each server start got one cold and one warm request. The table gives warm decode tok/s and the mean VRAM of the engine process while it wrote. Single runs, llama.cpp with default flags.
+
+| Card | Atomic Engine | Strata | llama.cpp | llama.cpp MTP 2 |
+|---|---:|---:|---:|---:|
+| RTX 5090 32 GB | **417 tok/s** · 20.9 GiB | 284 tok/s · 19.0 GiB | 207 tok/s · 18.5 GiB | 292 tok/s · 19.6 GiB |
+| RTX 4090 24 GB | **299 tok/s** · 20.7 GiB | 238 tok/s · 18.4 GiB | 148 tok/s · 18.3 GiB | 236 tok/s · 19.5 GiB |
+| RTX 3090 24 GB | **221 tok/s** · 20.6 GiB | 191 tok/s · 18.2 GiB | 118 tok/s · 18.2 GiB | 179 tok/s · 19.3 GiB |
+| RTX 4070 12 GB | 117 tok/s · 11.2 GiB | **123 tok/s** · 11.0 GiB | 39 tok/s · 10.5 GiB | 19 tok/s · 10.9 GiB |
+| RTX 3060 12 GB | 78 tok/s · 11.3 GiB | **84 tok/s** · 11.1 GiB | 25 tok/s · 10.6 GiB | 24 tok/s · 10.9 GiB |
+| RTX 4060 Ti 8 GB | **74 tok/s** · 7.1 GiB | 41 tok/s · 7.0 GiB | 28 tok/s · 6.6 GiB | 31 tok/s · 6.9 GiB |
+| RTX 4060 8 GB | **42 tok/s** · 7.3 GiB | did not run (small disk) | 16 tok/s · 6.7 GiB | 16 tok/s · 7.0 GiB |
+
+The same boxes limited to about 7.8 GB of VRAM are in [`budget-table.md`](nvidia-7-cards-qwen4-35b-2026-12-05/budget-table.md). Every run has its engine log, server log, full answers, streamed chunks with timestamps and VRAM samples.
