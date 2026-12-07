@@ -2,10 +2,13 @@
 
 Raw logs behind the r/LocalLLaMA post. Seven vast.ai containers (RTX 5090, 4090, 3090, 4070, 3060, 4060 Ti, 4060), rented on 05.12.2026 and destroyed after the runs.
 
+![Qwen4-35B-A3B decode speed on 7 NVIDIA cards](speed-chart.png)
+
 ## Request
 The same request for every engine through the OpenAI chat API. The prompt (80 tokens) asks for a complete Tetris game as one HTML file. max_tokens 512, temperature 0, thinking off, streamed. Each server start gets one cold request and one warm one. The post tables use the warm one: decode tok/s after the first token, as the server reports it.
 
 ## Where things are
+- `speed-chart.png`: the chart for our X post. Warm request on the whole card, llama.cpp with default flags.
 - `full-table.md`: the table from the post (whole card).
 - `budget-table.md`: the same boxes limited to about 7.8 GB of VRAM, 16 GiB of RAM and 6 CPUs (4 on the 4060, 5 on the 3060). Not in the post.
 - `summary.md`, `summary.json`: every card × mode × engine with warm and cold tok/s, TTFT, peak VRAM, peak host RSS and MTP acceptance.
